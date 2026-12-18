@@ -1,0 +1,116 @@
+{
+  "pure": {
+    "entropy": 0,
+    "nodes": 1,
+    "leaves": 1,
+    "depth": 0
+  },
+  "balanced": {
+    "entropy": 1,
+    "gains": {
+      "a": 1
+    },
+    "root": "a",
+    "nodes": 3,
+    "leaves": 2,
+    "depth": 1
+  },
+  "perfect": {
+    "entropy": 1,
+    "gains": {
+      "a": 1
+    },
+    "root": "a",
+    "nodes": 3,
+    "leaves": 2,
+    "depth": 1
+  },
+  "tie": {
+    "entropy": 1,
+    "gains": {
+      "a": 1,
+      "b": 1
+    },
+    "root": "a",
+    "nodes": 3,
+    "leaves": 2,
+    "depth": 1
+  },
+  "multi-value": {
+    "entropy": 1.584962500721156,
+    "gains": {
+      "color": 1.584962500721156
+    },
+    "root": "color",
+    "nodes": 4,
+    "leaves": 3,
+    "depth": 1
+  },
+  "xor": {
+    "entropy": 1,
+    "gains": {
+      "a": 0,
+      "b": 0
+    },
+    "root": "a",
+    "nodes": 7,
+    "leaves": 4,
+    "depth": 2
+  },
+  "zero-gain": {
+    "entropy": 1,
+    "gains": {
+      "a": 0
+    },
+    "root": "a",
+    "nodes": 2,
+    "leaves": 1,
+    "depth": 1
+  },
+  "conflicting": {
+    "entropy": 0.9182958340544896,
+    "gains": {
+      "a": 0.2516291673878229
+    },
+    "root": "a",
+    "nodes": 3,
+    "leaves": 2,
+    "depth": 1
+  },
+  "no-features": {
+    "entropy": 0.9182958340544896,
+    "nodes": 1,
+    "leaves": 1,
+    "depth": 0
+  },
+  "empty": {
+    "entropy": 0,
+    "nodes": 1,
+    "leaves": 1,
+    "depth": 0
+  },
+  "empty-branch": {
+    "entropy": 1,
+    "gains": {
+      "a": 1
+    },
+    "root": "a",
+    "nodes": 4,
+    "leaves": 3,
+    "depth": 1
+  },
+  "play-tennis": {
+    "entropy": 0.9402859586706311,
+    "gains": {
+      "outlook": 0.24674981977443933,
+      "temperature": 0.02922256565895487,
+      "humidity": 0.15183550136234159,
+      "wind": 0.04812703040826949
+    },
+    "root": "outlook",
+    "nodes": 8,
+    "leaves": 5,
+    "depth": 2,
+    "averageQuestions": 1.7142857142857142
+  }
+}

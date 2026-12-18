@@ -1,0 +1,769 @@
+{
+  "domain": {
+    "id": "transport",
+    "name": "Transportation",
+    "description": "Transportation: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+  },
+  "features": [
+    {
+      "key": "medium",
+      "label": "Môi trường di chuyển",
+      "question": "Môi trường di chuyển của đối tượng thuộc nhóm nào?",
+      "values": [
+        "đất",
+        "nước",
+        "dưới nước",
+        "không khí"
+      ],
+      "description": "Môi trường di chuyển. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "power",
+      "label": "Nguồn động lực",
+      "question": "Nguồn động lực của đối tượng thuộc nhóm nào?",
+      "values": [
+        "sức người",
+        "điện hỗ trợ",
+        "xăng",
+        "điện",
+        "diesel",
+        "gió",
+        "diesel điện",
+        "phản lực",
+        "tuabin",
+        "khí nóng",
+        "động cơ piston"
+      ],
+      "description": "Nguồn động lực. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "wheels",
+      "label": "Số bánh tiếp đất",
+      "question": "Số bánh tiếp đất của đối tượng thuộc nhóm nào?",
+      "values": [
+        "2",
+        "4",
+        "6",
+        "nhiều",
+        "0",
+        "3"
+      ],
+      "description": "Số bánh tiếp đất. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "purpose",
+      "label": "Mục đích chính",
+      "question": "Mục đích chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "cá nhân",
+        "công cộng",
+        "hàng hóa",
+        "cứu hộ y tế",
+        "chữa cháy",
+        "thể thao",
+        "giải trí",
+        "vận chuyển xe",
+        "nghiên cứu",
+        "cứu hộ",
+        "hỗ trợ di chuyển",
+        "nâng hàng",
+        "giám sát"
+      ],
+      "description": "Mục đích chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "capacity",
+      "label": "Nhóm sức chở",
+      "question": "Nhóm sức chở của đối tượng thuộc nhóm nào?",
+      "values": [
+        "1 người",
+        "1–2 người",
+        "2–7 người",
+        "nhiều người",
+        "ít người và hàng",
+        "ít người và cáng",
+        "đội và thiết bị",
+        "nhóm nhỏ",
+        "nhiều người và xe",
+        "thủy thủ và hàng",
+        "2 người",
+        "không người"
+      ],
+      "description": "Nhóm sức chở. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "control",
+      "label": "Cách điều khiển",
+      "question": "Cách điều khiển của đối tượng thuộc nhóm nào?",
+      "values": [
+        "ghi đông",
+        "vô lăng",
+        "buồng lái",
+        "mái chèo",
+        "bánh lái và buồm",
+        "điều chỉnh nhiệt",
+        "vành đẩy tay",
+        "cần điều khiển",
+        "điều khiển từ xa"
+      ],
+      "description": "Cách điều khiển. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "guide",
+      "label": "Hạ tầng dẫn hướng",
+      "question": "Hạ tầng dẫn hướng của đối tượng thuộc nhóm nào?",
+      "values": [
+        "đường bộ",
+        "đường ray",
+        "luồng nước",
+        "không ray",
+        "đường băng",
+        "bãi đáp"
+      ],
+      "description": "Hạ tầng dẫn hướng. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "enclosure",
+      "label": "Khoang bảo vệ",
+      "question": "Khoang bảo vệ của đối tượng thuộc nhóm nào?",
+      "values": [
+        "hở",
+        "kín",
+        "bán kín"
+      ],
+      "description": "Khoang bảo vệ. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    }
+  ],
+  "samples": [
+    {
+      "id": "transport-01",
+      "label": "Xe đạp",
+      "attributes": {
+        "medium": "đất",
+        "power": "sức người",
+        "wheels": "2",
+        "purpose": "cá nhân",
+        "capacity": "1 người",
+        "control": "ghi đông",
+        "guide": "đường bộ",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-02",
+      "label": "Xe đạp điện",
+      "attributes": {
+        "medium": "đất",
+        "power": "điện hỗ trợ",
+        "wheels": "2",
+        "purpose": "cá nhân",
+        "capacity": "1 người",
+        "control": "ghi đông",
+        "guide": "đường bộ",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-03",
+      "label": "Xe máy xăng",
+      "attributes": {
+        "medium": "đất",
+        "power": "xăng",
+        "wheels": "2",
+        "purpose": "cá nhân",
+        "capacity": "1–2 người",
+        "control": "ghi đông",
+        "guide": "đường bộ",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-04",
+      "label": "Ô tô con xăng",
+      "attributes": {
+        "medium": "đất",
+        "power": "xăng",
+        "wheels": "4",
+        "purpose": "cá nhân",
+        "capacity": "2–7 người",
+        "control": "vô lăng",
+        "guide": "đường bộ",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-05",
+      "label": "Ô tô điện",
+      "attributes": {
+        "medium": "đất",
+        "power": "điện",
+        "wheels": "4",
+        "purpose": "cá nhân",
+        "capacity": "2–7 người",
+        "control": "vô lăng",
+        "guide": "đường bộ",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-06",
+      "label": "Xe buýt diesel",
+      "attributes": {
+        "medium": "đất",
+        "power": "diesel",
+        "wheels": "6",
+        "purpose": "công cộng",
+        "capacity": "nhiều người",
+        "control": "vô lăng",
+        "guide": "đường bộ",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-07",
+      "label": "Xe tải nhẹ",
+      "attributes": {
+        "medium": "đất",
+        "power": "diesel",
+        "wheels": "4",
+        "purpose": "hàng hóa",
+        "capacity": "ít người và hàng",
+        "control": "vô lăng",
+        "guide": "đường bộ",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-08",
+      "label": "Xe cứu thương",
+      "attributes": {
+        "medium": "đất",
+        "power": "diesel",
+        "wheels": "4",
+        "purpose": "cứu hộ y tế",
+        "capacity": "ít người và cáng",
+        "control": "vô lăng",
+        "guide": "đường bộ",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-09",
+      "label": "Xe cứu hỏa",
+      "attributes": {
+        "medium": "đất",
+        "power": "diesel",
+        "wheels": "6",
+        "purpose": "chữa cháy",
+        "capacity": "đội và thiết bị",
+        "control": "vô lăng",
+        "guide": "đường bộ",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-10",
+      "label": "Tàu hỏa diesel",
+      "attributes": {
+        "medium": "đất",
+        "power": "diesel",
+        "wheels": "nhiều",
+        "purpose": "công cộng",
+        "capacity": "nhiều người",
+        "control": "buồng lái",
+        "guide": "đường ray",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-13",
+      "label": "Thuyền kayak",
+      "attributes": {
+        "medium": "nước",
+        "power": "sức người",
+        "wheels": "0",
+        "purpose": "thể thao",
+        "capacity": "1–2 người",
+        "control": "mái chèo",
+        "guide": "luồng nước",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-14",
+      "label": "Thuyền buồm",
+      "attributes": {
+        "medium": "nước",
+        "power": "gió",
+        "wheels": "0",
+        "purpose": "giải trí",
+        "capacity": "nhóm nhỏ",
+        "control": "bánh lái và buồm",
+        "guide": "luồng nước",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-15",
+      "label": "Phà chở ô tô",
+      "attributes": {
+        "medium": "nước",
+        "power": "diesel",
+        "wheels": "0",
+        "purpose": "vận chuyển xe",
+        "capacity": "nhiều người và xe",
+        "control": "buồng lái",
+        "guide": "luồng nước",
+        "enclosure": "bán kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-16",
+      "label": "Tàu chở hàng",
+      "attributes": {
+        "medium": "nước",
+        "power": "diesel",
+        "wheels": "0",
+        "purpose": "hàng hóa",
+        "capacity": "thủy thủ và hàng",
+        "control": "buồng lái",
+        "guide": "luồng nước",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-17",
+      "label": "Tàu ngầm",
+      "attributes": {
+        "medium": "dưới nước",
+        "power": "diesel điện",
+        "wheels": "0",
+        "purpose": "nghiên cứu",
+        "capacity": "nhóm nhỏ",
+        "control": "buồng lái",
+        "guide": "không ray",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-18",
+      "label": "Máy bay chở khách",
+      "attributes": {
+        "medium": "không khí",
+        "power": "phản lực",
+        "wheels": "nhiều",
+        "purpose": "công cộng",
+        "capacity": "nhiều người",
+        "control": "buồng lái",
+        "guide": "đường băng",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-19",
+      "label": "Trực thăng cứu hộ",
+      "attributes": {
+        "medium": "không khí",
+        "power": "tuabin",
+        "wheels": "0",
+        "purpose": "cứu hộ",
+        "capacity": "nhóm nhỏ",
+        "control": "buồng lái",
+        "guide": "bãi đáp",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-20",
+      "label": "Khinh khí cầu",
+      "attributes": {
+        "medium": "không khí",
+        "power": "khí nóng",
+        "wheels": "0",
+        "purpose": "giải trí",
+        "capacity": "nhóm nhỏ",
+        "control": "điều chỉnh nhiệt",
+        "guide": "không ray",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "transport-21",
+      "label": "Scooter điện đứng",
+      "attributes": {
+        "medium": "đất",
+        "power": "điện",
+        "wheels": "2",
+        "purpose": "cá nhân",
+        "capacity": "1 người",
+        "control": "ghi đông",
+        "guide": "đường bộ",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-22",
+      "label": "Xe máy điện",
+      "attributes": {
+        "medium": "đất",
+        "power": "điện",
+        "wheels": "2",
+        "purpose": "cá nhân",
+        "capacity": "1–2 người",
+        "control": "ghi đông",
+        "guide": "đường bộ",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-23",
+      "label": "Xe đạp đôi",
+      "attributes": {
+        "medium": "đất",
+        "power": "sức người",
+        "wheels": "2",
+        "purpose": "cá nhân",
+        "capacity": "2 người",
+        "control": "ghi đông",
+        "guide": "đường bộ",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-24",
+      "label": "Xe ba bánh đạp chở hàng",
+      "attributes": {
+        "medium": "đất",
+        "power": "sức người",
+        "wheels": "3",
+        "purpose": "hàng hóa",
+        "capacity": "ít người và hàng",
+        "control": "ghi đông",
+        "guide": "đường bộ",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-25",
+      "label": "Xe lăn tay",
+      "attributes": {
+        "medium": "đất",
+        "power": "sức người",
+        "wheels": "4",
+        "purpose": "hỗ trợ di chuyển",
+        "capacity": "1 người",
+        "control": "vành đẩy tay",
+        "guide": "đường bộ",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-26",
+      "label": "Xe lăn điện",
+      "attributes": {
+        "medium": "đất",
+        "power": "điện",
+        "wheels": "4",
+        "purpose": "hỗ trợ di chuyển",
+        "capacity": "1 người",
+        "control": "cần điều khiển",
+        "guide": "đường bộ",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-27",
+      "label": "Xe buýt điện",
+      "attributes": {
+        "medium": "đất",
+        "power": "điện",
+        "wheels": "6",
+        "purpose": "công cộng",
+        "capacity": "nhiều người",
+        "control": "vô lăng",
+        "guide": "đường bộ",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-28",
+      "label": "Xe tải nặng diesel",
+      "attributes": {
+        "medium": "đất",
+        "power": "diesel",
+        "wheels": "nhiều",
+        "purpose": "hàng hóa",
+        "capacity": "ít người và hàng",
+        "control": "vô lăng",
+        "guide": "đường bộ",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-29",
+      "label": "Xe cẩu tự hành",
+      "attributes": {
+        "medium": "đất",
+        "power": "diesel",
+        "wheels": "nhiều",
+        "purpose": "nâng hàng",
+        "capacity": "đội và thiết bị",
+        "control": "vô lăng",
+        "guide": "đường bộ",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-30",
+      "label": "Tàu hỏa điện",
+      "attributes": {
+        "medium": "đất",
+        "power": "điện",
+        "wheels": "nhiều",
+        "purpose": "công cộng",
+        "capacity": "nhiều người",
+        "control": "buồng lái",
+        "guide": "đường ray",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-31",
+      "label": "Ca nô máy",
+      "attributes": {
+        "medium": "nước",
+        "power": "xăng",
+        "wheels": "0",
+        "purpose": "cá nhân",
+        "capacity": "nhóm nhỏ",
+        "control": "vô lăng",
+        "guide": "luồng nước",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-32",
+      "label": "Thuyền chèo giải trí",
+      "attributes": {
+        "medium": "nước",
+        "power": "sức người",
+        "wheels": "0",
+        "purpose": "giải trí",
+        "capacity": "nhóm nhỏ",
+        "control": "mái chèo",
+        "guide": "luồng nước",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-33",
+      "label": "Máy bay cánh quạt nhỏ",
+      "attributes": {
+        "medium": "không khí",
+        "power": "động cơ piston",
+        "wheels": "3",
+        "purpose": "cá nhân",
+        "capacity": "nhóm nhỏ",
+        "control": "buồng lái",
+        "guide": "đường băng",
+        "enclosure": "kín"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "transport-34",
+      "label": "Drone quadcopter",
+      "attributes": {
+        "medium": "không khí",
+        "power": "điện",
+        "wheels": "0",
+        "purpose": "giám sát",
+        "capacity": "không người",
+        "control": "điều khiển từ xa",
+        "guide": "bãi đáp",
+        "enclosure": "hở"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    }
+  ],
+  "provenance": {
+    "kind": "authored",
+    "sources": [
+      {
+        "title": "US DOE AFDC — All-electric cars",
+        "url": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work",
+        "notes": "Tham khảo battery/electric motor; chưa đối chiếu các phương tiện còn lại."
+      },
+      {
+        "title": "DJI — Quadcopters",
+        "url": "https://www.dji.com/mini-3/specs",
+        "notes": "Tham khảo mô tả và nhóm phân loại; không xác minh độc lập toàn bộ thuộc tính của các mẫu mới."
+      }
+    ],
+    "conventions": [
+      "Cấu hình minh họa dân dụng điển hình, không áp dụng mọi phiên bản.",
+      "Bánh là bánh tiếp đất trên bộ/cất hạ cánh; trực thăng chọn càng trượt.",
+      "Nhóm capacity mô tả chức năng, không là thông số đăng kiểm.",
+      "Cấu hình mới: scooter điện đứng một người; xe máy điện 1–2 người; xe lăn tay có bốn bánh tiếp đất; xe tải nặng/xe cẩu nhiều bánh; máy bay piston nhỏ càng ba bánh; quadcopter không có bánh và không chở người. Capacity và purpose là nhóm mô tả công dụng, không phải thông số đăng kiểm."
+    ],
+    "notes": "Bộ dữ liệu giáo dục tự biên soạn, 32 đối tượng. Các mẫu trùng vector không phân biệt được đã bị loại khỏi dự án. Nguồn hỗ trợ tham khảo, không chứng nhận toàn bộ ô; cần review dữ kiện và quy ước trước khi dùng như dữ liệu thực tế."
+  }
+}

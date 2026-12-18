@@ -1,0 +1,51 @@
+{
+  "domain": {
+    "id": "multi-value",
+    "name": "multi-value",
+    "description": "Benchmark với expected tính tay, không dùng engine."
+  },
+  "features": [
+    {
+      "key": "color",
+      "label": "color",
+      "question": "color?",
+      "values": [
+        "red",
+        "green",
+        "blue"
+      ],
+      "description": "Categorical benchmark attribute."
+    }
+  ],
+  "samples": [
+    {
+      "id": "multi-value-1",
+      "label": "A",
+      "attributes": {
+        "color": "red"
+      }
+    },
+    {
+      "id": "multi-value-2",
+      "label": "B",
+      "attributes": {
+        "color": "green"
+      }
+    },
+    {
+      "id": "multi-value-3",
+      "label": "C",
+      "attributes": {
+        "color": "blue"
+      }
+    }
+  ],
+  "provenance": {
+    "kind": "benchmark",
+    "sources": [],
+    "conventions": [
+      "Tie: schema order; majority: Unicode ascending."
+    ],
+    "notes": "Expected values tính độc lập bằng log2 và đếm tay; xem expected.json và README.md."
+  }
+}

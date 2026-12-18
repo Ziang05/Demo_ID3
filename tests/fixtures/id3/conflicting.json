@@ -1,0 +1,50 @@
+{
+  "domain": {
+    "id": "conflicting",
+    "name": "conflicting",
+    "description": "Benchmark với expected tính tay, không dùng engine."
+  },
+  "features": [
+    {
+      "key": "a",
+      "label": "a",
+      "question": "a?",
+      "values": [
+        "0",
+        "1"
+      ],
+      "description": "Categorical benchmark attribute."
+    }
+  ],
+  "samples": [
+    {
+      "id": "conflicting-1",
+      "label": "no",
+      "attributes": {
+        "a": "0"
+      }
+    },
+    {
+      "id": "conflicting-2",
+      "label": "yes",
+      "attributes": {
+        "a": "0"
+      }
+    },
+    {
+      "id": "conflicting-3",
+      "label": "yes",
+      "attributes": {
+        "a": "1"
+      }
+    }
+  ],
+  "provenance": {
+    "kind": "benchmark",
+    "sources": [],
+    "conventions": [
+      "Tie: schema order; majority: Unicode ascending."
+    ],
+    "notes": "Expected values tính độc lập bằng log2 và đếm tay; xem expected.json và README.md."
+  }
+}

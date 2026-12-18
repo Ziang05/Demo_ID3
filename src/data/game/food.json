@@ -1,0 +1,814 @@
+{
+  "domain": {
+    "id": "food",
+    "name": "Food World",
+    "description": "Food World: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+  },
+  "features": [
+    {
+      "key": "method",
+      "label": "Cách chế biến chính",
+      "question": "Cách chế biến chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "ninh và chần",
+        "nấu",
+        "nướng và kẹp",
+        "nướng",
+        "chiên đảo",
+        "ninh",
+        "cuốn",
+        "chiên ngập dầu",
+        "chiên chảo",
+        "luộc",
+        "hấp",
+        "luộc và sốt",
+        "cuốn ép",
+        "ninh và luộc",
+        "trộn",
+        "nấu sốt",
+        "đông lạnh",
+        "lên men",
+        "xay trộn"
+      ],
+      "description": "Cách chế biến chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "base",
+      "label": "Nhóm nguyên liệu nền",
+      "question": "Nhóm nguyên liệu nền của đối tượng thuộc nhóm nào?",
+      "values": [
+        "bánh gạo",
+        "bún gạo",
+        "bột mì",
+        "gạo",
+        "bánh tráng",
+        "bột gạo",
+        "gạo nếp",
+        "mì lúa mì",
+        "khoai",
+        "rau",
+        "đậu",
+        "sữa",
+        "trứng sữa"
+      ],
+      "description": "Nhóm nguyên liệu nền. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "protein",
+      "label": "Nhóm đạm chính",
+      "question": "Nhóm đạm chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "bò",
+        "bò heo",
+        "cua",
+        "heo",
+        "trứng",
+        "gà",
+        "tôm",
+        "heo đậu",
+        "đậu",
+        "sữa",
+        "không thêm đạm",
+        "cá",
+        "trứng sữa",
+        "hải sản"
+      ],
+      "description": "Nhóm đạm chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "form",
+      "label": "Dạng món",
+      "question": "Dạng món của đối tượng thuộc nhóm nào?",
+      "values": [
+        "nước",
+        "kẹp",
+        "cơm đĩa",
+        "sệt",
+        "cuốn",
+        "bánh mỏng",
+        "gói lá",
+        "hạt dẻo",
+        "bánh dẹt",
+        "sợi sốt",
+        "miếng nhỏ",
+        "thanh nhỏ",
+        "rau trộn",
+        "miếng sốt",
+        "đông mềm",
+        "nước ngọt",
+        "viên",
+        "nhuyễn",
+        "bánh có nhân"
+      ],
+      "description": "Dạng món. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "taste",
+      "label": "Vị nổi bật",
+      "question": "Vị nổi bật của đối tượng thuộc nhóm nào?",
+      "values": [
+        "mặn",
+        "cay",
+        "chua",
+        "mặn ngọt",
+        "thanh",
+        "bùi",
+        "chua mặn",
+        "chua nhẹ",
+        "ngọt",
+        "chua ngọt"
+      ],
+      "description": "Vị nổi bật. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "temperature",
+      "label": "Nhiệt độ phục vụ",
+      "question": "Nhiệt độ phục vụ của đối tượng thuộc nhóm nào?",
+      "values": [
+        "nóng",
+        "ấm",
+        "nguội",
+        "lạnh đông",
+        "lạnh"
+      ],
+      "description": "Nhiệt độ phục vụ. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "origin",
+      "label": "Truyền thống ẩm thực tham khảo",
+      "question": "Truyền thống ẩm thực tham khảo của đối tượng thuộc nhóm nào?",
+      "values": [
+        "Việt Nam",
+        "Đông Á",
+        "Ý",
+        "Nhật Bản",
+        "Mỹ",
+        "quốc tế",
+        "châu Âu",
+        "Bỉ",
+        "Trung Đông",
+        "Tây Ban Nha",
+        "Thái Lan"
+      ],
+      "description": "Truyền thống ẩm thực tham khảo. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "utensil",
+      "label": "Cách ăn phổ biến",
+      "question": "Cách ăn phổ biến của đối tượng thuộc nhóm nào?",
+      "values": [
+        "đũa thìa",
+        "tay",
+        "thìa nĩa",
+        "thìa",
+        "đũa",
+        "tay đũa",
+        "nĩa"
+      ],
+      "description": "Cách ăn phổ biến. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    }
+  ],
+  "samples": [
+    {
+      "id": "food-01",
+      "label": "Phở bò",
+      "attributes": {
+        "method": "ninh và chần",
+        "base": "bánh gạo",
+        "protein": "bò",
+        "form": "nước",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Việt Nam",
+        "utensil": "đũa thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-02",
+      "label": "Bún bò Huế",
+      "attributes": {
+        "method": "ninh và chần",
+        "base": "bún gạo",
+        "protein": "bò heo",
+        "form": "nước",
+        "taste": "cay",
+        "temperature": "nóng",
+        "origin": "Việt Nam",
+        "utensil": "đũa thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-03",
+      "label": "Bún riêu cua",
+      "attributes": {
+        "method": "nấu",
+        "base": "bún gạo",
+        "protein": "cua",
+        "form": "nước",
+        "taste": "chua",
+        "temperature": "nóng",
+        "origin": "Việt Nam",
+        "utensil": "đũa thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-04",
+      "label": "Bánh mì thịt",
+      "attributes": {
+        "method": "nướng và kẹp",
+        "base": "bột mì",
+        "protein": "heo",
+        "form": "kẹp",
+        "taste": "mặn",
+        "temperature": "ấm",
+        "origin": "Việt Nam",
+        "utensil": "tay"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-05",
+      "label": "Cơm tấm sườn",
+      "attributes": {
+        "method": "nướng",
+        "base": "gạo",
+        "protein": "heo",
+        "form": "cơm đĩa",
+        "taste": "mặn ngọt",
+        "temperature": "ấm",
+        "origin": "Việt Nam",
+        "utensil": "thìa nĩa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-06",
+      "label": "Cơm chiên trứng",
+      "attributes": {
+        "method": "chiên đảo",
+        "base": "gạo",
+        "protein": "trứng",
+        "form": "cơm đĩa",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Đông Á",
+        "utensil": "thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-07",
+      "label": "Cháo gà",
+      "attributes": {
+        "method": "ninh",
+        "base": "gạo",
+        "protein": "gà",
+        "form": "sệt",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Đông Á",
+        "utensil": "thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-08",
+      "label": "Gỏi cuốn tôm",
+      "attributes": {
+        "method": "cuốn",
+        "base": "bánh tráng",
+        "protein": "tôm",
+        "form": "cuốn",
+        "taste": "thanh",
+        "temperature": "nguội",
+        "origin": "Việt Nam",
+        "utensil": "tay"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-09",
+      "label": "Chả giò thịt",
+      "attributes": {
+        "method": "chiên ngập dầu",
+        "base": "bánh tráng",
+        "protein": "heo",
+        "form": "cuốn",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Việt Nam",
+        "utensil": "đũa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-10",
+      "label": "Bánh xèo tôm",
+      "attributes": {
+        "method": "chiên chảo",
+        "base": "bột gạo",
+        "protein": "tôm",
+        "form": "bánh mỏng",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Việt Nam",
+        "utensil": "tay đũa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-11",
+      "label": "Bánh chưng",
+      "attributes": {
+        "method": "luộc",
+        "base": "gạo nếp",
+        "protein": "heo đậu",
+        "form": "gói lá",
+        "taste": "mặn",
+        "temperature": "nguội",
+        "origin": "Việt Nam",
+        "utensil": "đũa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-12",
+      "label": "Xôi đậu xanh",
+      "attributes": {
+        "method": "hấp",
+        "base": "gạo nếp",
+        "protein": "đậu",
+        "form": "hạt dẻo",
+        "taste": "bùi",
+        "temperature": "ấm",
+        "origin": "Việt Nam",
+        "utensil": "thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-13",
+      "label": "Pizza phô mai",
+      "attributes": {
+        "method": "nướng",
+        "base": "bột mì",
+        "protein": "sữa",
+        "form": "bánh dẹt",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Ý",
+        "utensil": "tay"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-14",
+      "label": "Spaghetti cà chua",
+      "attributes": {
+        "method": "luộc và sốt",
+        "base": "mì lúa mì",
+        "protein": "không thêm đạm",
+        "form": "sợi sốt",
+        "taste": "chua mặn",
+        "temperature": "nóng",
+        "origin": "Ý",
+        "utensil": "nĩa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-15",
+      "label": "Sushi cá hồi",
+      "attributes": {
+        "method": "cuốn ép",
+        "base": "gạo",
+        "protein": "cá",
+        "form": "miếng nhỏ",
+        "taste": "chua nhẹ",
+        "temperature": "nguội",
+        "origin": "Nhật Bản",
+        "utensil": "đũa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-16",
+      "label": "Ramen thịt heo",
+      "attributes": {
+        "method": "ninh và luộc",
+        "base": "mì lúa mì",
+        "protein": "heo",
+        "form": "nước",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Nhật Bản",
+        "utensil": "đũa thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-17",
+      "label": "Hamburger bò",
+      "attributes": {
+        "method": "nướng và kẹp",
+        "base": "bột mì",
+        "protein": "bò",
+        "form": "kẹp",
+        "taste": "mặn",
+        "temperature": "ấm",
+        "origin": "Mỹ",
+        "utensil": "tay"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-18",
+      "label": "Khoai tây chiên",
+      "attributes": {
+        "method": "chiên ngập dầu",
+        "base": "khoai",
+        "protein": "không thêm đạm",
+        "form": "thanh nhỏ",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "quốc tế",
+        "utensil": "tay"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-19",
+      "label": "Salad rau dầu giấm",
+      "attributes": {
+        "method": "trộn",
+        "base": "rau",
+        "protein": "không thêm đạm",
+        "form": "rau trộn",
+        "taste": "chua",
+        "temperature": "nguội",
+        "origin": "quốc tế",
+        "utensil": "nĩa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-20",
+      "label": "Đậu phụ sốt cà chua",
+      "attributes": {
+        "method": "nấu sốt",
+        "base": "đậu",
+        "protein": "đậu",
+        "form": "miếng sốt",
+        "taste": "chua mặn",
+        "temperature": "nóng",
+        "origin": "Việt Nam",
+        "utensil": "đũa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-21",
+      "label": "Kem sữa",
+      "attributes": {
+        "method": "đông lạnh",
+        "base": "sữa",
+        "protein": "sữa",
+        "form": "đông mềm",
+        "taste": "ngọt",
+        "temperature": "lạnh đông",
+        "origin": "quốc tế",
+        "utensil": "thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-22",
+      "label": "Sữa chua",
+      "attributes": {
+        "method": "lên men",
+        "base": "sữa",
+        "protein": "sữa",
+        "form": "sệt",
+        "taste": "chua ngọt",
+        "temperature": "lạnh",
+        "origin": "quốc tế",
+        "utensil": "thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-23",
+      "label": "Chè đậu đen",
+      "attributes": {
+        "method": "ninh",
+        "base": "đậu",
+        "protein": "đậu",
+        "form": "nước ngọt",
+        "taste": "ngọt",
+        "temperature": "lạnh",
+        "origin": "Việt Nam",
+        "utensil": "thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-24",
+      "label": "Bánh flan",
+      "attributes": {
+        "method": "hấp",
+        "base": "trứng sữa",
+        "protein": "trứng sữa",
+        "form": "đông mềm",
+        "taste": "ngọt",
+        "temperature": "lạnh",
+        "origin": "châu Âu",
+        "utensil": "thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "food-25",
+      "label": "Pancake trứng sữa",
+      "attributes": {
+        "method": "chiên chảo",
+        "base": "bột mì",
+        "protein": "trứng sữa",
+        "form": "bánh dẹt",
+        "taste": "ngọt",
+        "temperature": "ấm",
+        "origin": "Mỹ",
+        "utensil": "thìa nĩa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "food-26",
+      "label": "Waffle Bỉ",
+      "attributes": {
+        "method": "nướng",
+        "base": "bột mì",
+        "protein": "trứng sữa",
+        "form": "bánh dẹt",
+        "taste": "ngọt",
+        "temperature": "ấm",
+        "origin": "Bỉ",
+        "utensil": "thìa nĩa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "food-27",
+      "label": "Falafel đậu gà",
+      "attributes": {
+        "method": "chiên ngập dầu",
+        "base": "đậu",
+        "protein": "đậu",
+        "form": "viên",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Trung Đông",
+        "utensil": "tay"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "food-28",
+      "label": "Hummus đậu gà",
+      "attributes": {
+        "method": "xay trộn",
+        "base": "đậu",
+        "protein": "đậu",
+        "form": "nhuyễn",
+        "taste": "bùi",
+        "temperature": "nguội",
+        "origin": "Trung Đông",
+        "utensil": "thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "food-29",
+      "label": "Paella hải sản",
+      "attributes": {
+        "method": "nấu",
+        "base": "gạo",
+        "protein": "hải sản",
+        "form": "cơm đĩa",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Tây Ban Nha",
+        "utensil": "thìa nĩa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "food-30",
+      "label": "Pad Thai tôm",
+      "attributes": {
+        "method": "chiên đảo",
+        "base": "bánh gạo",
+        "protein": "tôm",
+        "form": "sợi sốt",
+        "taste": "chua ngọt",
+        "temperature": "nóng",
+        "origin": "Thái Lan",
+        "utensil": "đũa thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "food-31",
+      "label": "Canh miso đậu phụ",
+      "attributes": {
+        "method": "nấu",
+        "base": "đậu",
+        "protein": "đậu",
+        "form": "nước",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Nhật Bản",
+        "utensil": "thìa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "food-32",
+      "label": "Bánh bao nhân heo",
+      "attributes": {
+        "method": "hấp",
+        "base": "bột mì",
+        "protein": "heo",
+        "form": "bánh có nhân",
+        "taste": "mặn",
+        "temperature": "nóng",
+        "origin": "Đông Á",
+        "utensil": "tay"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    }
+  ],
+  "provenance": {
+    "kind": "authored",
+    "sources": [
+      {
+        "title": "Good Food — Easy egg-fried rice",
+        "url": "https://www.bbcgoodfood.com/recipes/egg-fried-rice",
+        "notes": "Tham khảo cơm/trứng/chiên đảo; các món khác tự biên soạn chưa xác minh."
+      },
+      {
+        "title": "Good Food — Pad Thai",
+        "url": "https://www.bbcgoodfood.com/recipes/pad-thai",
+        "notes": "Tham khảo mô tả và nhóm phân loại; không xác minh độc lập toàn bộ thuộc tính của các mẫu mới."
+      },
+      {
+        "title": "Good Food — Falafel",
+        "url": "https://www.bbcgoodfood.com/recipes/the-best-falafel",
+        "notes": "Tham khảo mô tả và nhóm phân loại; không xác minh độc lập toàn bộ thuộc tính của các mẫu mới."
+      },
+      {
+        "title": "Good Food — Paella",
+        "url": "https://www.bbcgoodfood.com/recipes/764637/easy-paella",
+        "notes": "Tham khảo mô tả và nhóm phân loại; không xác minh độc lập toàn bộ thuộc tính của các mẫu mới."
+      }
+    ],
+    "conventions": [
+      "Mỗi món là công thức minh họa tự biên soạn, món thật có nhiều biến thể.",
+      "Protein là nguyên liệu đạm được thêm, không là phân tích dinh dưỡng; không thêm đạm không có nghĩa protein bằng 0.",
+      "Origin là truyền thống gắn với biến thể, không khẳng định nơi phát minh độc quyền.",
+      "Chả giò dùng bánh tráng gạo; bánh chưng nhân heo đậu; chè dùng đá.",
+      "Các món mới dùng biến thể ghi rõ trong tên: Pancake/Waffle có trứng sữa; falafel chiên, hummus xay; paella hải sản; Pad Thai tôm dùng sợi gạo dẹt (nhóm bánh gạo); canh miso có đậu phụ; bánh bao nhân heo. Đạm là nhóm thêm nổi bật, không liệt kê mọi thành phần."
+    ],
+    "notes": "Bộ dữ liệu giáo dục tự biên soạn, 32 đối tượng. Các mẫu trùng vector không phân biệt được đã bị loại khỏi dự án. Nguồn hỗ trợ tham khảo, không chứng nhận toàn bộ ô; cần review dữ kiện và quy ước trước khi dùng như dữ liệu thực tế."
+  }
+}

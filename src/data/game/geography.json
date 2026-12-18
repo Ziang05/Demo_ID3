@@ -1,0 +1,783 @@
+{
+  "domain": {
+    "id": "geography",
+    "name": "Geography",
+    "description": "Geography: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+  },
+  "features": [
+    {
+      "key": "continent",
+      "label": "Châu lục",
+      "question": "Châu lục của đối tượng thuộc nhóm nào?",
+      "values": [
+        "châu Á",
+        "châu Âu",
+        "châu Phi",
+        "Bắc Mỹ",
+        "Nam Mỹ",
+        "châu Đại Dương"
+      ],
+      "description": "Châu lục. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "region",
+      "label": "Tiểu vùng địa lý",
+      "question": "Tiểu vùng địa lý của đối tượng thuộc nhóm nào?",
+      "values": [
+        "Đông Nam Á",
+        "Đông Á",
+        "Nam Á",
+        "Tây Âu",
+        "Nam Âu",
+        "Bắc Âu",
+        "Bắc Phi",
+        "Đông Phi",
+        "Nam Phi",
+        "Bắc Mỹ",
+        "Nam Mỹ",
+        "Australia New Zealand",
+        "Trung Mỹ"
+      ],
+      "description": "Tiểu vùng địa lý. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "coast",
+      "label": "Giáp biển",
+      "question": "Giáp biển của đối tượng thuộc nhóm nào?",
+      "values": [
+        "có",
+        "không"
+      ],
+      "description": "Giáp biển. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "territory",
+      "label": "Dạng lãnh thổ chính",
+      "question": "Dạng lãnh thổ chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "lục địa",
+        "quần đảo",
+        "bán đảo",
+        "đảo"
+      ],
+      "description": "Dạng lãnh thổ chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "hemisphere",
+      "label": "Bán cầu theo xích đạo",
+      "question": "Bán cầu theo xích đạo của đối tượng thuộc nhóm nào?",
+      "values": [
+        "Bắc",
+        "cả hai",
+        "Nam"
+      ],
+      "description": "Bán cầu theo xích đạo. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "climate",
+      "label": "Nhóm khí hậu nổi bật",
+      "question": "Nhóm khí hậu nổi bật của đối tượng thuộc nhóm nào?",
+      "values": [
+        "nhiệt đới gió mùa",
+        "ôn đới gió mùa",
+        "xích đạo",
+        "đa dạng",
+        "lục địa khô",
+        "ôn đới",
+        "ôn đới núi cao",
+        "Địa Trung Hải",
+        "ôn đới hải dương",
+        "hoang mạc",
+        "nhiệt đới và cao nguyên",
+        "ôn đới lạnh và cực",
+        "nhiệt đới",
+        "khô hạn nổi bật",
+        "nhiệt đới và khô hạn",
+        "xích đạo và núi cao",
+        "núi cao và cận nhiệt",
+        "cận cực hải dương",
+        "ôn đới lạnh",
+        "Địa Trung Hải và khô hạn"
+      ],
+      "description": "Nhóm khí hậu nổi bật. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "terrain",
+      "label": "Địa hình nổi bật",
+      "question": "Địa hình nổi bật của đối tượng thuộc nhóm nào?",
+      "values": [
+        "đồi núi và đồng bằng",
+        "đồng bằng và núi",
+        "núi",
+        "núi lửa và đồng bằng",
+        "núi đồng bằng cao nguyên",
+        "cao nguyên",
+        "núi và đồng bằng",
+        "đồi và đồng bằng",
+        "hoang mạc và thung lũng",
+        "đồng bằng núi và khiên",
+        "đồng bằng và cao nguyên",
+        "cao nguyên và đồng bằng",
+        "cao nguyên và núi",
+        "núi và hoang mạc",
+        "đồng bằng châu thổ",
+        "đồng bằng ven biển và núi",
+        "núi lửa và cao nguyên",
+        "núi và vịnh hẹp",
+        "đồng bằng và hồ"
+      ],
+      "description": "Địa hình nổi bật. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "ocean",
+      "label": "Hệ đại dương tiếp giáp",
+      "question": "Hệ đại dương tiếp giáp của đối tượng thuộc nhóm nào?",
+      "values": [
+        "Thái Bình Dương",
+        "Ấn Độ Dương và Thái Bình Dương",
+        "không giáp",
+        "Ấn Độ Dương",
+        "Đại Tây Dương",
+        "Đại Tây Dương và Ấn Độ Dương",
+        "ba đại dương",
+        "Đại Tây Dương và Thái Bình Dương",
+        "Đại Tây Dương và Bắc Băng Dương"
+      ],
+      "description": "Hệ đại dương tiếp giáp. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    }
+  ],
+  "samples": [
+    {
+      "id": "geography-01",
+      "label": "Việt Nam",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Đông Nam Á",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "nhiệt đới gió mùa",
+        "terrain": "đồi núi và đồng bằng",
+        "ocean": "Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-02",
+      "label": "Thái Lan",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Đông Nam Á",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "nhiệt đới gió mùa",
+        "terrain": "đồng bằng và núi",
+        "ocean": "Ấn Độ Dương và Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-03",
+      "label": "Lào",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Đông Nam Á",
+        "coast": "không",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "nhiệt đới gió mùa",
+        "terrain": "núi",
+        "ocean": "không giáp"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-04",
+      "label": "Nhật Bản",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Đông Á",
+        "coast": "có",
+        "territory": "quần đảo",
+        "hemisphere": "Bắc",
+        "climate": "ôn đới gió mùa",
+        "terrain": "núi",
+        "ocean": "Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-05",
+      "label": "Indonesia",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Đông Nam Á",
+        "coast": "có",
+        "territory": "quần đảo",
+        "hemisphere": "cả hai",
+        "climate": "xích đạo",
+        "terrain": "núi lửa và đồng bằng",
+        "ocean": "Ấn Độ Dương và Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-06",
+      "label": "Ấn Độ",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Nam Á",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "nhiệt đới gió mùa",
+        "terrain": "núi đồng bằng cao nguyên",
+        "ocean": "Ấn Độ Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-07",
+      "label": "Trung Quốc",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Đông Á",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "đa dạng",
+        "terrain": "núi đồng bằng cao nguyên",
+        "ocean": "Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-08",
+      "label": "Mông Cổ",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Đông Á",
+        "coast": "không",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "lục địa khô",
+        "terrain": "cao nguyên",
+        "ocean": "không giáp"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-11",
+      "label": "Thụy Sĩ",
+      "attributes": {
+        "continent": "châu Âu",
+        "region": "Tây Âu",
+        "coast": "không",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "ôn đới núi cao",
+        "terrain": "núi",
+        "ocean": "không giáp"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-12",
+      "label": "Ý",
+      "attributes": {
+        "continent": "châu Âu",
+        "region": "Nam Âu",
+        "coast": "có",
+        "territory": "bán đảo",
+        "hemisphere": "Bắc",
+        "climate": "Địa Trung Hải",
+        "terrain": "núi và đồng bằng",
+        "ocean": "Đại Tây Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-13",
+      "label": "Anh quốc",
+      "attributes": {
+        "continent": "châu Âu",
+        "region": "Bắc Âu",
+        "coast": "có",
+        "territory": "quần đảo",
+        "hemisphere": "Bắc",
+        "climate": "ôn đới hải dương",
+        "terrain": "đồi và đồng bằng",
+        "ocean": "Đại Tây Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-14",
+      "label": "Ai Cập",
+      "attributes": {
+        "continent": "châu Phi",
+        "region": "Bắc Phi",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "hoang mạc",
+        "terrain": "hoang mạc và thung lũng",
+        "ocean": "Đại Tây Dương và Ấn Độ Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-15",
+      "label": "Kenya",
+      "attributes": {
+        "continent": "châu Phi",
+        "region": "Đông Phi",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "cả hai",
+        "climate": "nhiệt đới và cao nguyên",
+        "terrain": "cao nguyên",
+        "ocean": "Ấn Độ Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-16",
+      "label": "Nam Phi",
+      "attributes": {
+        "continent": "châu Phi",
+        "region": "Nam Phi",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Nam",
+        "climate": "đa dạng",
+        "terrain": "cao nguyên",
+        "ocean": "Đại Tây Dương và Ấn Độ Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-17",
+      "label": "Canada",
+      "attributes": {
+        "continent": "Bắc Mỹ",
+        "region": "Bắc Mỹ",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "ôn đới lạnh và cực",
+        "terrain": "đồng bằng núi và khiên",
+        "ocean": "ba đại dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-18",
+      "label": "Brazil",
+      "attributes": {
+        "continent": "Nam Mỹ",
+        "region": "Nam Mỹ",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "cả hai",
+        "climate": "nhiệt đới",
+        "terrain": "đồng bằng và cao nguyên",
+        "ocean": "Đại Tây Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-19",
+      "label": "Australia",
+      "attributes": {
+        "continent": "châu Đại Dương",
+        "region": "Australia New Zealand",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Nam",
+        "climate": "khô hạn nổi bật",
+        "terrain": "cao nguyên và đồng bằng",
+        "ocean": "Ấn Độ Dương và Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-20",
+      "label": "New Zealand",
+      "attributes": {
+        "continent": "châu Đại Dương",
+        "region": "Australia New Zealand",
+        "coast": "có",
+        "territory": "quần đảo",
+        "hemisphere": "Nam",
+        "climate": "ôn đới hải dương",
+        "terrain": "núi",
+        "ocean": "Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "geography-21",
+      "label": "Hoa Kỳ",
+      "attributes": {
+        "continent": "Bắc Mỹ",
+        "region": "Bắc Mỹ",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "đa dạng",
+        "terrain": "núi và đồng bằng",
+        "ocean": "Đại Tây Dương và Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-22",
+      "label": "Mexico",
+      "attributes": {
+        "continent": "Bắc Mỹ",
+        "region": "Trung Mỹ",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "nhiệt đới và khô hạn",
+        "terrain": "cao nguyên và núi",
+        "ocean": "Đại Tây Dương và Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-23",
+      "label": "Ecuador",
+      "attributes": {
+        "continent": "Nam Mỹ",
+        "region": "Nam Mỹ",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "cả hai",
+        "climate": "xích đạo và núi cao",
+        "terrain": "núi và đồng bằng",
+        "ocean": "Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-24",
+      "label": "Chile",
+      "attributes": {
+        "continent": "Nam Mỹ",
+        "region": "Nam Mỹ",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Nam",
+        "climate": "đa dạng",
+        "terrain": "núi và hoang mạc",
+        "ocean": "Thái Bình Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-25",
+      "label": "Argentina",
+      "attributes": {
+        "continent": "Nam Mỹ",
+        "region": "Nam Mỹ",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Nam",
+        "climate": "ôn đới",
+        "terrain": "đồng bằng và núi",
+        "ocean": "Đại Tây Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-26",
+      "label": "Bolivia",
+      "attributes": {
+        "continent": "Nam Mỹ",
+        "region": "Nam Mỹ",
+        "coast": "không",
+        "territory": "lục địa",
+        "hemisphere": "Nam",
+        "climate": "nhiệt đới và cao nguyên",
+        "terrain": "núi đồng bằng cao nguyên",
+        "ocean": "không giáp"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-27",
+      "label": "Nepal",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Nam Á",
+        "coast": "không",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "núi cao và cận nhiệt",
+        "terrain": "núi",
+        "ocean": "không giáp"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-28",
+      "label": "Bangladesh",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Nam Á",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "nhiệt đới gió mùa",
+        "terrain": "đồng bằng châu thổ",
+        "ocean": "Ấn Độ Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-29",
+      "label": "Sri Lanka",
+      "attributes": {
+        "continent": "châu Á",
+        "region": "Nam Á",
+        "coast": "có",
+        "territory": "đảo",
+        "hemisphere": "Bắc",
+        "climate": "nhiệt đới gió mùa",
+        "terrain": "đồng bằng ven biển và núi",
+        "ocean": "Ấn Độ Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-30",
+      "label": "Iceland",
+      "attributes": {
+        "continent": "châu Âu",
+        "region": "Bắc Âu",
+        "coast": "có",
+        "territory": "đảo",
+        "hemisphere": "Bắc",
+        "climate": "cận cực hải dương",
+        "terrain": "núi lửa và cao nguyên",
+        "ocean": "Đại Tây Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-31",
+      "label": "Na Uy",
+      "attributes": {
+        "continent": "châu Âu",
+        "region": "Bắc Âu",
+        "coast": "có",
+        "territory": "bán đảo",
+        "hemisphere": "Bắc",
+        "climate": "ôn đới lạnh và cực",
+        "terrain": "núi và vịnh hẹp",
+        "ocean": "Đại Tây Dương và Bắc Băng Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-32",
+      "label": "Phần Lan",
+      "attributes": {
+        "continent": "châu Âu",
+        "region": "Bắc Âu",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "ôn đới lạnh",
+        "terrain": "đồng bằng và hồ",
+        "ocean": "Đại Tây Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-33",
+      "label": "Morocco",
+      "attributes": {
+        "continent": "châu Phi",
+        "region": "Bắc Phi",
+        "coast": "có",
+        "territory": "lục địa",
+        "hemisphere": "Bắc",
+        "climate": "Địa Trung Hải và khô hạn",
+        "terrain": "núi và hoang mạc",
+        "ocean": "Đại Tây Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "geography-34",
+      "label": "Madagascar",
+      "attributes": {
+        "continent": "châu Phi",
+        "region": "Đông Phi",
+        "coast": "có",
+        "territory": "đảo",
+        "hemisphere": "Nam",
+        "climate": "nhiệt đới",
+        "terrain": "cao nguyên và đồng bằng",
+        "ocean": "Ấn Độ Dương"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    }
+  ],
+  "provenance": {
+    "kind": "authored",
+    "sources": [
+      {
+        "title": "UN Statistics Division — M49",
+        "url": "https://unstats.un.org/unsd/methodology/m49/",
+        "notes": "Tham khảo nhóm vùng; chưa xác minh từng ô khí hậu, bờ biển, địa hình."
+      },
+      {
+        "title": "World Bank — Country climate profiles",
+        "url": "https://climateknowledgeportal.worldbank.org/country-profiles",
+        "notes": "Tham khảo mô tả và nhóm phân loại; không xác minh độc lập toàn bộ thuộc tính của các mẫu mới."
+      }
+    ],
+    "conventions": [
+      "Chỉ xét lãnh thổ chính, không gồm lãnh thổ hải ngoại. Ai Cập xếp châu Phi, không phủ nhận Sinai thuộc châu Á.",
+      "Tiểu vùng phổ thông gần UN M49; không là lập trường chính trị. Anh quốc là United Kingdom.",
+      "Gộp biển rìa: Địa Trung Hải/Bắc Hải -> Đại Tây Dương, Biển Đỏ -> Ấn Độ Dương. Canada ba đại dương gồm Bắc Băng Dương.",
+      "Chưa đối chiếu từng ô. Không dùng dân số/GDP/biên giới tranh chấp.",
+      "Chỉ xét lãnh thổ chính. Mexico thuộc Bắc Mỹ và tiểu vùng Trung Mỹ theo M49; Ecuador nằm hai bên xích đạo. Biển Baltic quy về lưu vực Đại Tây Dương. Đảo là một đảo chính cùng các đảo nhỏ, phân biệt với quần đảo. Khí hậu/địa hình vẫn là nhóm nổi bật có giản lược, cần review từng ô.",
+      "Riêng Hoa Kỳ, mô tả 48 bang liền kề, không gồm Alaska và Hawaii; trường đại dương vì vậy ghi Đại Tây Dương và Thái Bình Dương."
+    ],
+    "notes": "Bộ dữ liệu giáo dục tự biên soạn, 32 đối tượng. Các mẫu trùng vector không phân biệt được đã bị loại khỏi dự án. Nguồn hỗ trợ tham khảo, không chứng nhận toàn bộ ô; cần review dữ kiện và quy ước trước khi dùng như dữ liệu thực tế."
+  }
+}

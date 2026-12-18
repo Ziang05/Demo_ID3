@@ -1,0 +1,817 @@
+{
+  "domain": {
+    "id": "careers",
+    "name": "Career World",
+    "description": "Career World: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+  },
+  "features": [
+    {
+      "key": "sector",
+      "label": "Lĩnh vực công việc",
+      "question": "Lĩnh vực công việc của đối tượng thuộc nhóm nào?",
+      "values": [
+        "y tế",
+        "giáo dục",
+        "công nghệ",
+        "sáng tạo",
+        "xây dựng",
+        "kỹ thuật",
+        "dịch vụ",
+        "nông nghiệp",
+        "truyền thông",
+        "pháp lý",
+        "cứu hộ",
+        "vận tải",
+        "tài chính",
+        "bảo tồn"
+      ],
+      "description": "Lĩnh vực công việc. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "setting",
+      "label": "Nơi làm việc chính",
+      "question": "Nơi làm việc chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "cơ sở y tế",
+        "nhà thuốc",
+        "phòng khám",
+        "lớp học",
+        "lớp học và nghiên cứu",
+        "văn phòng từ xa",
+        "studio từ xa",
+        "văn phòng và công trường",
+        "công trường và văn phòng",
+        "hiện trường",
+        "xưởng",
+        "bếp",
+        "đồng ruộng",
+        "hiện trường và tòa soạn",
+        "văn phòng và tòa",
+        "buồng lái",
+        "thư viện",
+        "studio và hiện trường",
+        "tiệm",
+        "khách sạn",
+        "phòng thí nghiệm"
+      ],
+      "description": "Nơi làm việc chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "tool",
+      "label": "Công cụ chính theo nhóm",
+      "question": "Công cụ chính theo nhóm của đối tượng thuộc nhóm nào?",
+      "values": [
+        "dụng cụ y tế",
+        "thuốc và phần mềm",
+        "dụng cụ nha khoa",
+        "tài liệu và máy tính",
+        "máy tính",
+        "máy tính và bản vẽ",
+        "đo đạc và máy tính",
+        "dụng cụ điện",
+        "dụng cụ cơ khí",
+        "dụng cụ bếp",
+        "lò và dụng cụ bếp",
+        "nông cụ",
+        "ghi âm và máy tính",
+        "hồ sơ và máy tính",
+        "thiết bị cứu hộ",
+        "thiết bị điều khiển",
+        "máy ảnh",
+        "thiết bị âm thanh",
+        "dụng cụ mộc",
+        "thiết bị hàn",
+        "dụng cụ tóc",
+        "thiết bị quan trắc",
+        "thiết bị xét nghiệm"
+      ],
+      "description": "Công cụ chính theo nhóm. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "output",
+      "label": "Sản phẩm công việc",
+      "question": "Sản phẩm công việc của đối tượng thuộc nhóm nào?",
+      "values": [
+        "dịch vụ sức khỏe",
+        "tư vấn chuyên môn",
+        "tri thức",
+        "sản phẩm số",
+        "thông tin phân tích",
+        "thiết kế",
+        "giải pháp kỹ thuật",
+        "sửa chữa lắp đặt",
+        "thực phẩm",
+        "nông sản",
+        "thông tin xã hội",
+        "ứng cứu",
+        "vận chuyển",
+        "thông tin tài chính",
+        "thông tin tư liệu",
+        "hình ảnh",
+        "văn bản",
+        "giao tiếp",
+        "đồ gỗ",
+        "kết cấu kim loại",
+        "dịch vụ cá nhân",
+        "dịch vụ khách hàng",
+        "bảo vệ tài nguyên"
+      ],
+      "description": "Sản phẩm công việc. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "contact",
+      "label": "Tương tác trực tiếp",
+      "question": "Tương tác trực tiếp của đối tượng thuộc nhóm nào?",
+      "values": [
+        "cao",
+        "vừa",
+        "thấp"
+      ],
+      "description": "Tương tác trực tiếp. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "physical",
+      "label": "Mức hoạt động thể lực",
+      "question": "Mức hoạt động thể lực của đối tượng thuộc nhóm nào?",
+      "values": [
+        "vừa",
+        "cao",
+        "thấp"
+      ],
+      "description": "Mức hoạt động thể lực. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "schedule",
+      "label": "Lịch làm việc điển hình",
+      "question": "Lịch làm việc điển hình của đối tượng thuộc nhóm nào?",
+      "values": [
+        "theo ca",
+        "giờ hẹn",
+        "theo thời khóa biểu",
+        "linh hoạt",
+        "giờ hành chính",
+        "theo dự án",
+        "theo công việc",
+        "theo mùa",
+        "theo vụ việc",
+        "theo chuyến"
+      ],
+      "description": "Lịch làm việc điển hình. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "focus",
+      "label": "Đối tượng công việc",
+      "question": "Đối tượng công việc của đối tượng thuộc nhóm nào?",
+      "values": [
+        "con người",
+        "vật tư chuyên môn",
+        "con người và thông tin",
+        "hệ thống số",
+        "thông tin",
+        "công trình",
+        "hạ tầng kỹ thuật",
+        "phương tiện",
+        "thực phẩm",
+        "cây trồng",
+        "con người và tài sản",
+        "động vật",
+        "vật liệu",
+        "hệ sinh thái",
+        "mẫu sinh học"
+      ],
+      "description": "Đối tượng công việc. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    }
+  ],
+  "samples": [
+    {
+      "id": "careers-01",
+      "label": "Bác sĩ lâm sàng",
+      "attributes": {
+        "sector": "y tế",
+        "setting": "cơ sở y tế",
+        "tool": "dụng cụ y tế",
+        "output": "dịch vụ sức khỏe",
+        "contact": "cao",
+        "physical": "vừa",
+        "schedule": "theo ca",
+        "focus": "con người"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-02",
+      "label": "Điều dưỡng",
+      "attributes": {
+        "sector": "y tế",
+        "setting": "cơ sở y tế",
+        "tool": "dụng cụ y tế",
+        "output": "dịch vụ sức khỏe",
+        "contact": "cao",
+        "physical": "cao",
+        "schedule": "theo ca",
+        "focus": "con người"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-03",
+      "label": "Dược sĩ nhà thuốc",
+      "attributes": {
+        "sector": "y tế",
+        "setting": "nhà thuốc",
+        "tool": "thuốc và phần mềm",
+        "output": "tư vấn chuyên môn",
+        "contact": "cao",
+        "physical": "vừa",
+        "schedule": "theo ca",
+        "focus": "vật tư chuyên môn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-04",
+      "label": "Nha sĩ",
+      "attributes": {
+        "sector": "y tế",
+        "setting": "phòng khám",
+        "tool": "dụng cụ nha khoa",
+        "output": "dịch vụ sức khỏe",
+        "contact": "cao",
+        "physical": "vừa",
+        "schedule": "giờ hẹn",
+        "focus": "con người"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-05",
+      "label": "Giáo viên phổ thông",
+      "attributes": {
+        "sector": "giáo dục",
+        "setting": "lớp học",
+        "tool": "tài liệu và máy tính",
+        "output": "tri thức",
+        "contact": "cao",
+        "physical": "vừa",
+        "schedule": "theo thời khóa biểu",
+        "focus": "con người"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-06",
+      "label": "Giảng viên đại học",
+      "attributes": {
+        "sector": "giáo dục",
+        "setting": "lớp học và nghiên cứu",
+        "tool": "tài liệu và máy tính",
+        "output": "tri thức",
+        "contact": "cao",
+        "physical": "thấp",
+        "schedule": "linh hoạt",
+        "focus": "con người và thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-07",
+      "label": "Lập trình viên",
+      "attributes": {
+        "sector": "công nghệ",
+        "setting": "văn phòng từ xa",
+        "tool": "máy tính",
+        "output": "sản phẩm số",
+        "contact": "vừa",
+        "physical": "thấp",
+        "schedule": "giờ hành chính",
+        "focus": "hệ thống số"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-08",
+      "label": "Chuyên viên phân tích dữ liệu",
+      "attributes": {
+        "sector": "công nghệ",
+        "setting": "văn phòng từ xa",
+        "tool": "máy tính",
+        "output": "thông tin phân tích",
+        "contact": "vừa",
+        "physical": "thấp",
+        "schedule": "giờ hành chính",
+        "focus": "thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-09",
+      "label": "Thiết kế đồ họa",
+      "attributes": {
+        "sector": "sáng tạo",
+        "setting": "studio từ xa",
+        "tool": "máy tính",
+        "output": "thiết kế",
+        "contact": "vừa",
+        "physical": "thấp",
+        "schedule": "linh hoạt",
+        "focus": "thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-10",
+      "label": "Kiến trúc sư",
+      "attributes": {
+        "sector": "xây dựng",
+        "setting": "văn phòng và công trường",
+        "tool": "máy tính và bản vẽ",
+        "output": "thiết kế",
+        "contact": "vừa",
+        "physical": "vừa",
+        "schedule": "giờ hành chính",
+        "focus": "công trình"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-11",
+      "label": "Kỹ sư xây dựng",
+      "attributes": {
+        "sector": "xây dựng",
+        "setting": "công trường và văn phòng",
+        "tool": "đo đạc và máy tính",
+        "output": "giải pháp kỹ thuật",
+        "contact": "vừa",
+        "physical": "vừa",
+        "schedule": "theo dự án",
+        "focus": "công trình"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-12",
+      "label": "Thợ điện",
+      "attributes": {
+        "sector": "kỹ thuật",
+        "setting": "hiện trường",
+        "tool": "dụng cụ điện",
+        "output": "sửa chữa lắp đặt",
+        "contact": "vừa",
+        "physical": "cao",
+        "schedule": "theo công việc",
+        "focus": "hạ tầng kỹ thuật"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-13",
+      "label": "Thợ sửa ô tô",
+      "attributes": {
+        "sector": "kỹ thuật",
+        "setting": "xưởng",
+        "tool": "dụng cụ cơ khí",
+        "output": "sửa chữa lắp đặt",
+        "contact": "vừa",
+        "physical": "cao",
+        "schedule": "theo công việc",
+        "focus": "phương tiện"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-14",
+      "label": "Đầu bếp",
+      "attributes": {
+        "sector": "dịch vụ",
+        "setting": "bếp",
+        "tool": "dụng cụ bếp",
+        "output": "thực phẩm",
+        "contact": "vừa",
+        "physical": "cao",
+        "schedule": "theo ca",
+        "focus": "thực phẩm"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-15",
+      "label": "Thợ làm bánh",
+      "attributes": {
+        "sector": "dịch vụ",
+        "setting": "bếp",
+        "tool": "lò và dụng cụ bếp",
+        "output": "thực phẩm",
+        "contact": "vừa",
+        "physical": "cao",
+        "schedule": "theo ca",
+        "focus": "thực phẩm"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-16",
+      "label": "Nông dân trồng trọt",
+      "attributes": {
+        "sector": "nông nghiệp",
+        "setting": "đồng ruộng",
+        "tool": "nông cụ",
+        "output": "nông sản",
+        "contact": "thấp",
+        "physical": "cao",
+        "schedule": "theo mùa",
+        "focus": "cây trồng"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-17",
+      "label": "Nhà báo",
+      "attributes": {
+        "sector": "truyền thông",
+        "setting": "hiện trường và tòa soạn",
+        "tool": "ghi âm và máy tính",
+        "output": "thông tin xã hội",
+        "contact": "cao",
+        "physical": "vừa",
+        "schedule": "linh hoạt",
+        "focus": "thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-18",
+      "label": "Luật sư",
+      "attributes": {
+        "sector": "pháp lý",
+        "setting": "văn phòng và tòa",
+        "tool": "hồ sơ và máy tính",
+        "output": "tư vấn chuyên môn",
+        "contact": "cao",
+        "physical": "thấp",
+        "schedule": "theo vụ việc",
+        "focus": "con người và thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-19",
+      "label": "Lính cứu hỏa",
+      "attributes": {
+        "sector": "cứu hộ",
+        "setting": "hiện trường",
+        "tool": "thiết bị cứu hộ",
+        "output": "ứng cứu",
+        "contact": "cao",
+        "physical": "cao",
+        "schedule": "theo ca",
+        "focus": "con người và tài sản"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-20",
+      "label": "Phi công dân dụng",
+      "attributes": {
+        "sector": "vận tải",
+        "setting": "buồng lái",
+        "tool": "thiết bị điều khiển",
+        "output": "vận chuyển",
+        "contact": "vừa",
+        "physical": "thấp",
+        "schedule": "theo chuyến",
+        "focus": "phương tiện"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "careers-21",
+      "label": "Bác sĩ thú y",
+      "attributes": {
+        "sector": "y tế",
+        "setting": "phòng khám",
+        "tool": "dụng cụ y tế",
+        "output": "dịch vụ sức khỏe",
+        "contact": "cao",
+        "physical": "vừa",
+        "schedule": "giờ hẹn",
+        "focus": "động vật"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-22",
+      "label": "Kế toán",
+      "attributes": {
+        "sector": "tài chính",
+        "setting": "văn phòng từ xa",
+        "tool": "máy tính",
+        "output": "thông tin tài chính",
+        "contact": "vừa",
+        "physical": "thấp",
+        "schedule": "giờ hành chính",
+        "focus": "thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-23",
+      "label": "Thủ thư",
+      "attributes": {
+        "sector": "giáo dục",
+        "setting": "thư viện",
+        "tool": "tài liệu và máy tính",
+        "output": "thông tin tư liệu",
+        "contact": "cao",
+        "physical": "vừa",
+        "schedule": "theo ca",
+        "focus": "thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-24",
+      "label": "Nhiếp ảnh gia",
+      "attributes": {
+        "sector": "sáng tạo",
+        "setting": "studio và hiện trường",
+        "tool": "máy ảnh",
+        "output": "hình ảnh",
+        "contact": "vừa",
+        "physical": "vừa",
+        "schedule": "theo dự án",
+        "focus": "con người và thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-25",
+      "label": "Biên dịch viên",
+      "attributes": {
+        "sector": "dịch vụ",
+        "setting": "văn phòng từ xa",
+        "tool": "tài liệu và máy tính",
+        "output": "văn bản",
+        "contact": "thấp",
+        "physical": "thấp",
+        "schedule": "theo dự án",
+        "focus": "thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-26",
+      "label": "Phiên dịch viên",
+      "attributes": {
+        "sector": "dịch vụ",
+        "setting": "hiện trường",
+        "tool": "thiết bị âm thanh",
+        "output": "giao tiếp",
+        "contact": "cao",
+        "physical": "thấp",
+        "schedule": "theo công việc",
+        "focus": "con người và thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-27",
+      "label": "Thợ mộc",
+      "attributes": {
+        "sector": "kỹ thuật",
+        "setting": "xưởng",
+        "tool": "dụng cụ mộc",
+        "output": "đồ gỗ",
+        "contact": "vừa",
+        "physical": "cao",
+        "schedule": "theo dự án",
+        "focus": "vật liệu"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-28",
+      "label": "Thợ hàn",
+      "attributes": {
+        "sector": "kỹ thuật",
+        "setting": "xưởng",
+        "tool": "thiết bị hàn",
+        "output": "kết cấu kim loại",
+        "contact": "thấp",
+        "physical": "cao",
+        "schedule": "theo ca",
+        "focus": "vật liệu"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-29",
+      "label": "Thợ cắt tóc",
+      "attributes": {
+        "sector": "dịch vụ",
+        "setting": "tiệm",
+        "tool": "dụng cụ tóc",
+        "output": "dịch vụ cá nhân",
+        "contact": "cao",
+        "physical": "vừa",
+        "schedule": "theo ca",
+        "focus": "con người"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-30",
+      "label": "Nhân viên lễ tân khách sạn",
+      "attributes": {
+        "sector": "dịch vụ",
+        "setting": "khách sạn",
+        "tool": "máy tính",
+        "output": "dịch vụ khách hàng",
+        "contact": "cao",
+        "physical": "thấp",
+        "schedule": "theo ca",
+        "focus": "con người và thông tin"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-31",
+      "label": "Kiểm lâm",
+      "attributes": {
+        "sector": "bảo tồn",
+        "setting": "hiện trường",
+        "tool": "thiết bị quan trắc",
+        "output": "bảo vệ tài nguyên",
+        "contact": "vừa",
+        "physical": "cao",
+        "schedule": "theo ca",
+        "focus": "hệ sinh thái"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "careers-32",
+      "label": "Kỹ thuật viên xét nghiệm y tế",
+      "attributes": {
+        "sector": "y tế",
+        "setting": "phòng thí nghiệm",
+        "tool": "thiết bị xét nghiệm",
+        "output": "thông tin phân tích",
+        "contact": "thấp",
+        "physical": "vừa",
+        "schedule": "theo ca",
+        "focus": "mẫu sinh học"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    }
+  ],
+  "provenance": {
+    "kind": "authored",
+    "sources": [
+      {
+        "title": "O*NET OnLine",
+        "url": "https://www.onetonline.org/",
+        "notes": "Đã xem mô hình work activities/work context; chưa đối chiếu từng occupation."
+      },
+      {
+        "title": "BLS — Occupational Outlook Handbook",
+        "url": "https://www.bls.gov/ooh/",
+        "notes": "Tham khảo mô tả và nhóm phân loại; không xác minh độc lập toàn bộ thuộc tính của các mẫu mới."
+      }
+    ],
+    "conventions": [
+      "Mô tả nhiệm vụ điển hình tự biên soạn, không dùng giới tính/thu nhập.",
+      "Contact và thể lực tương đối theo nhiệm vụ, cần review bởi người trong nghề.",
+      "Output/focus dùng nhóm khái quát, không dùng tên nghề làm giá trị; không feature nào có 20 giá trị riêng cho 20 mẫu.",
+      "Các nghề bổ sung mô tả một bối cảnh điển hình: thú y phòng khám; thư viện; nhiếp ảnh theo dự án; biên dịch văn bản và phiên dịch trực tiếp; mộc/hàn tại xưởng; lễ tân khách sạn theo ca; kiểm lâm hiện trường; xét nghiệm trong phòng thí nghiệm. Lịch làm việc, tiếp xúc và thể lực có thể khác giữa nơi làm việc."
+    ],
+    "notes": "Bộ dữ liệu giáo dục tự biên soạn, 32 đối tượng. Các mẫu trùng vector không phân biệt được đã bị loại khỏi dự án. Nguồn hỗ trợ tham khảo, không chứng nhận toàn bộ ô; cần review dữ kiện và quy ước trước khi dùng như dữ liệu thực tế."
+  }
+}

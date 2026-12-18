@@ -1,0 +1,207 @@
+{
+  "domain": {
+    "id": "play-tennis",
+    "name": "play-tennis",
+    "description": "Benchmark với expected tính tay, không dùng engine."
+  },
+  "features": [
+    {
+      "key": "outlook",
+      "label": "outlook",
+      "question": "outlook?",
+      "values": [
+        "Sunny",
+        "Overcast",
+        "Rain"
+      ],
+      "description": "Categorical benchmark attribute."
+    },
+    {
+      "key": "temperature",
+      "label": "temperature",
+      "question": "temperature?",
+      "values": [
+        "Hot",
+        "Mild",
+        "Cool"
+      ],
+      "description": "Categorical benchmark attribute."
+    },
+    {
+      "key": "humidity",
+      "label": "humidity",
+      "question": "humidity?",
+      "values": [
+        "High",
+        "Normal"
+      ],
+      "description": "Categorical benchmark attribute."
+    },
+    {
+      "key": "wind",
+      "label": "wind",
+      "question": "wind?",
+      "values": [
+        "Weak",
+        "Strong"
+      ],
+      "description": "Categorical benchmark attribute."
+    }
+  ],
+  "samples": [
+    {
+      "id": "play-tennis-1",
+      "label": "No",
+      "attributes": {
+        "outlook": "Sunny",
+        "temperature": "Hot",
+        "humidity": "High",
+        "wind": "Weak"
+      }
+    },
+    {
+      "id": "play-tennis-2",
+      "label": "No",
+      "attributes": {
+        "outlook": "Sunny",
+        "temperature": "Hot",
+        "humidity": "High",
+        "wind": "Strong"
+      }
+    },
+    {
+      "id": "play-tennis-3",
+      "label": "Yes",
+      "attributes": {
+        "outlook": "Overcast",
+        "temperature": "Hot",
+        "humidity": "High",
+        "wind": "Weak"
+      }
+    },
+    {
+      "id": "play-tennis-4",
+      "label": "Yes",
+      "attributes": {
+        "outlook": "Rain",
+        "temperature": "Mild",
+        "humidity": "High",
+        "wind": "Weak"
+      }
+    },
+    {
+      "id": "play-tennis-5",
+      "label": "Yes",
+      "attributes": {
+        "outlook": "Rain",
+        "temperature": "Cool",
+        "humidity": "Normal",
+        "wind": "Weak"
+      }
+    },
+    {
+      "id": "play-tennis-6",
+      "label": "No",
+      "attributes": {
+        "outlook": "Rain",
+        "temperature": "Cool",
+        "humidity": "Normal",
+        "wind": "Strong"
+      }
+    },
+    {
+      "id": "play-tennis-7",
+      "label": "Yes",
+      "attributes": {
+        "outlook": "Overcast",
+        "temperature": "Cool",
+        "humidity": "Normal",
+        "wind": "Strong"
+      }
+    },
+    {
+      "id": "play-tennis-8",
+      "label": "No",
+      "attributes": {
+        "outlook": "Sunny",
+        "temperature": "Mild",
+        "humidity": "High",
+        "wind": "Weak"
+      }
+    },
+    {
+      "id": "play-tennis-9",
+      "label": "Yes",
+      "attributes": {
+        "outlook": "Sunny",
+        "temperature": "Cool",
+        "humidity": "Normal",
+        "wind": "Weak"
+      }
+    },
+    {
+      "id": "play-tennis-10",
+      "label": "Yes",
+      "attributes": {
+        "outlook": "Rain",
+        "temperature": "Mild",
+        "humidity": "Normal",
+        "wind": "Weak"
+      }
+    },
+    {
+      "id": "play-tennis-11",
+      "label": "Yes",
+      "attributes": {
+        "outlook": "Sunny",
+        "temperature": "Mild",
+        "humidity": "Normal",
+        "wind": "Strong"
+      }
+    },
+    {
+      "id": "play-tennis-12",
+      "label": "Yes",
+      "attributes": {
+        "outlook": "Overcast",
+        "temperature": "Mild",
+        "humidity": "High",
+        "wind": "Strong"
+      }
+    },
+    {
+      "id": "play-tennis-13",
+      "label": "Yes",
+      "attributes": {
+        "outlook": "Overcast",
+        "temperature": "Hot",
+        "humidity": "Normal",
+        "wind": "Weak"
+      }
+    },
+    {
+      "id": "play-tennis-14",
+      "label": "No",
+      "attributes": {
+        "outlook": "Rain",
+        "temperature": "Mild",
+        "humidity": "High",
+        "wind": "Strong"
+      }
+    }
+  ],
+  "provenance": {
+    "kind": "reference",
+    "sources": [
+      {
+        "title": "Play Tennis 14-row CSV (D1?D14)",
+        "url": "https://github.com/shazizisazi/Datasets/blob/main/play_tennis.csv",
+        "notes": "Đã đối chiếu 14 dòng CSV raw ngày 2026-12-17; temp đổi thành temperature, day chỉ là ID."
+      }
+    ],
+    "conventions": [
+      "Tie: schema order; majority: Unicode ascending."
+    ],
+    "notes": "Expected values tính độc lập bằng log2 và đếm tay; xem expected.json và README.md."
+  }
+}

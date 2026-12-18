@@ -1,0 +1,4430 @@
+[
+  {
+    "file": "animals.json",
+    "domain": {
+      "id": "animals",
+      "name": "Animal World",
+      "description": "Animal World: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+    },
+    "validation": {
+      "valid": true,
+      "issues": [
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-01",
+          "sampleIds": [
+            "animals-01"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-02",
+          "sampleIds": [
+            "animals-02"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-03",
+          "sampleIds": [
+            "animals-03"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-04",
+          "sampleIds": [
+            "animals-04"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-05",
+          "sampleIds": [
+            "animals-05"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-06",
+          "sampleIds": [
+            "animals-06"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-09",
+          "sampleIds": [
+            "animals-09"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-10",
+          "sampleIds": [
+            "animals-10"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-11",
+          "sampleIds": [
+            "animals-11"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-12",
+          "sampleIds": [
+            "animals-12"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-13",
+          "sampleIds": [
+            "animals-13"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-14",
+          "sampleIds": [
+            "animals-14"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-15",
+          "sampleIds": [
+            "animals-15"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-16",
+          "sampleIds": [
+            "animals-16"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-17",
+          "sampleIds": [
+            "animals-17"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-18",
+          "sampleIds": [
+            "animals-18"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-19",
+          "sampleIds": [
+            "animals-19"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-20",
+          "sampleIds": [
+            "animals-20"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-21",
+          "sampleIds": [
+            "animals-21"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-22",
+          "sampleIds": [
+            "animals-22"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-23",
+          "sampleIds": [
+            "animals-23"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-24",
+          "sampleIds": [
+            "animals-24"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-25",
+          "sampleIds": [
+            "animals-25"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-26",
+          "sampleIds": [
+            "animals-26"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-27",
+          "sampleIds": [
+            "animals-27"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-28",
+          "sampleIds": [
+            "animals-28"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-29",
+          "sampleIds": [
+            "animals-29"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-30",
+          "sampleIds": [
+            "animals-30"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-31",
+          "sampleIds": [
+            "animals-31"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-32",
+          "sampleIds": [
+            "animals-32"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-33",
+          "sampleIds": [
+            "animals-33"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: animals-34",
+          "sampleIds": [
+            "animals-34"
+          ]
+        }
+      ],
+      "distinguishable": true,
+      "conflictingGroups": []
+    },
+    "statistics": {
+      "datasetSize": 32,
+      "attributes": 9,
+      "binaryQuestions": 57,
+      "sourceAverageQuestions": 2.28125,
+      "sourceRawEvents": 905,
+      "sourceSummarySteps": 187,
+      "rawEvents": 3775,
+      "summarySteps": 283,
+      "classes": 32,
+      "nodes": 63,
+      "leaves": 32,
+      "maxDepth": 6,
+      "samples": 32,
+      "averageQuestions": 5.03125,
+      "ambiguousLeaves": 0
+    },
+    "predictions": [
+      {
+        "id": "animals-01",
+        "expected": "Voi châu Phi",
+        "predicted": "Voi châu Phi",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Voi châu Phi"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-02",
+        "expected": "Hươu cao cổ",
+        "predicted": "Hươu cao cổ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Hươu cao cổ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-03",
+        "expected": "Sư tử",
+        "predicted": "Sư tử",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Sư tử"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-04",
+        "expected": "Hổ",
+        "predicted": "Hổ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Hổ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-05",
+        "expected": "Chó nhà",
+        "predicted": "Chó nhà",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Chó nhà"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "animals-06",
+        "expected": "Mèo nhà",
+        "predicted": "Mèo nhà",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Mèo nhà"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-09",
+        "expected": "Thỏ châu Âu",
+        "predicted": "Thỏ châu Âu",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thỏ châu Âu"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-10",
+        "expected": "Gấu trúc lớn",
+        "predicted": "Gấu trúc lớn",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Gấu trúc lớn"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-11",
+        "expected": "Gấu nâu",
+        "predicted": "Gấu nâu",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Gấu nâu"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "animals-12",
+        "expected": "Gấu Bắc Cực",
+        "predicted": "Gấu Bắc Cực",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Gấu Bắc Cực"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-13",
+        "expected": "Cá heo mũi chai",
+        "predicted": "Cá heo mũi chai",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Cá heo mũi chai"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-14",
+        "expected": "Cá voi xanh",
+        "predicted": "Cá voi xanh",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Cá voi xanh"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-15",
+        "expected": "Dơi quạ",
+        "predicted": "Dơi quạ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Dơi quạ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-16",
+        "expected": "Chuột túi đỏ",
+        "predicted": "Chuột túi đỏ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Chuột túi đỏ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-17",
+        "expected": "Đại bàng vàng",
+        "predicted": "Đại bàng vàng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Đại bàng vàng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-18",
+        "expected": "Cú lợn",
+        "predicted": "Cú lợn",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Cú lợn"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-19",
+        "expected": "Chim cánh cụt hoàng đế",
+        "predicted": "Chim cánh cụt hoàng đế",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Chim cánh cụt hoàng đế"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-20",
+        "expected": "Đà điểu",
+        "predicted": "Đà điểu",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Đà điểu"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-21",
+        "expected": "Vịt nhà",
+        "predicted": "Vịt nhà",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Vịt nhà"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-22",
+        "expected": "Gà nhà",
+        "predicted": "Gà nhà",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Gà nhà"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-23",
+        "expected": "Cá sấu sông Nile",
+        "predicted": "Cá sấu sông Nile",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Cá sấu sông Nile"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "animals-24",
+        "expected": "Rùa xanh",
+        "predicted": "Rùa xanh",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Rùa xanh"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-25",
+        "expected": "Trăn Miến Điện",
+        "predicted": "Trăn Miến Điện",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Trăn Miến Điện"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-26",
+        "expected": "Ếch đồng",
+        "predicted": "Ếch đồng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ếch đồng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-27",
+        "expected": "Cá mập trắng",
+        "predicted": "Cá mập trắng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Cá mập trắng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-28",
+        "expected": "Cá vàng",
+        "predicted": "Cá vàng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Cá vàng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-29",
+        "expected": "Bướm cải",
+        "predicted": "Bướm cải",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bướm cải"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-30",
+        "expected": "Ong mật",
+        "predicted": "Ong mật",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ong mật"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-31",
+        "expected": "Nhện nhà",
+        "predicted": "Nhện nhà",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Nhện nhà"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-32",
+        "expected": "Bạch tuộc thường",
+        "predicted": "Bạch tuộc thường",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bạch tuộc thường"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-33",
+        "expected": "Kỳ giông Axolotl",
+        "predicted": "Kỳ giông Axolotl",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Kỳ giông Axolotl"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "animals-34",
+        "expected": "Giun đất",
+        "predicted": "Giun đất",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Giun đất"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      }
+    ]
+  },
+  {
+    "file": "careers.json",
+    "domain": {
+      "id": "careers",
+      "name": "Career World",
+      "description": "Career World: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+    },
+    "validation": {
+      "valid": true,
+      "issues": [
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-01",
+          "sampleIds": [
+            "careers-01"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-02",
+          "sampleIds": [
+            "careers-02"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-03",
+          "sampleIds": [
+            "careers-03"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-04",
+          "sampleIds": [
+            "careers-04"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-05",
+          "sampleIds": [
+            "careers-05"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-06",
+          "sampleIds": [
+            "careers-06"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-07",
+          "sampleIds": [
+            "careers-07"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-08",
+          "sampleIds": [
+            "careers-08"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-09",
+          "sampleIds": [
+            "careers-09"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-10",
+          "sampleIds": [
+            "careers-10"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-11",
+          "sampleIds": [
+            "careers-11"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-12",
+          "sampleIds": [
+            "careers-12"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-13",
+          "sampleIds": [
+            "careers-13"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-14",
+          "sampleIds": [
+            "careers-14"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-15",
+          "sampleIds": [
+            "careers-15"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-16",
+          "sampleIds": [
+            "careers-16"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-17",
+          "sampleIds": [
+            "careers-17"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-18",
+          "sampleIds": [
+            "careers-18"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-19",
+          "sampleIds": [
+            "careers-19"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-20",
+          "sampleIds": [
+            "careers-20"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-21",
+          "sampleIds": [
+            "careers-21"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-22",
+          "sampleIds": [
+            "careers-22"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-23",
+          "sampleIds": [
+            "careers-23"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-24",
+          "sampleIds": [
+            "careers-24"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-25",
+          "sampleIds": [
+            "careers-25"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-26",
+          "sampleIds": [
+            "careers-26"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-27",
+          "sampleIds": [
+            "careers-27"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-28",
+          "sampleIds": [
+            "careers-28"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-29",
+          "sampleIds": [
+            "careers-29"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-30",
+          "sampleIds": [
+            "careers-30"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-31",
+          "sampleIds": [
+            "careers-31"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: careers-32",
+          "sampleIds": [
+            "careers-32"
+          ]
+        }
+      ],
+      "distinguishable": true,
+      "conflictingGroups": []
+    },
+    "statistics": {
+      "datasetSize": 32,
+      "attributes": 8,
+      "binaryQuestions": 112,
+      "sourceAverageQuestions": 1.625,
+      "sourceRawEvents": 1225,
+      "sourceSummarySteps": 157,
+      "rawEvents": 7183,
+      "summarySteps": 283,
+      "classes": 32,
+      "nodes": 63,
+      "leaves": 32,
+      "maxDepth": 6,
+      "samples": 32,
+      "averageQuestions": 5.0625,
+      "ambiguousLeaves": 0
+    },
+    "predictions": [
+      {
+        "id": "careers-01",
+        "expected": "Bác sĩ lâm sàng",
+        "predicted": "Bác sĩ lâm sàng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bác sĩ lâm sàng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-02",
+        "expected": "Điều dưỡng",
+        "predicted": "Điều dưỡng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Điều dưỡng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-03",
+        "expected": "Dược sĩ nhà thuốc",
+        "predicted": "Dược sĩ nhà thuốc",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Dược sĩ nhà thuốc"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "careers-04",
+        "expected": "Nha sĩ",
+        "predicted": "Nha sĩ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Nha sĩ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-05",
+        "expected": "Giáo viên phổ thông",
+        "predicted": "Giáo viên phổ thông",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Giáo viên phổ thông"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-06",
+        "expected": "Giảng viên đại học",
+        "predicted": "Giảng viên đại học",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Giảng viên đại học"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "careers-07",
+        "expected": "Lập trình viên",
+        "predicted": "Lập trình viên",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Lập trình viên"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-08",
+        "expected": "Chuyên viên phân tích dữ liệu",
+        "predicted": "Chuyên viên phân tích dữ liệu",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Chuyên viên phân tích dữ liệu"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-09",
+        "expected": "Thiết kế đồ họa",
+        "predicted": "Thiết kế đồ họa",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thiết kế đồ họa"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-10",
+        "expected": "Kiến trúc sư",
+        "predicted": "Kiến trúc sư",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Kiến trúc sư"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "careers-11",
+        "expected": "Kỹ sư xây dựng",
+        "predicted": "Kỹ sư xây dựng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Kỹ sư xây dựng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "careers-12",
+        "expected": "Thợ điện",
+        "predicted": "Thợ điện",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thợ điện"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-13",
+        "expected": "Thợ sửa ô tô",
+        "predicted": "Thợ sửa ô tô",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thợ sửa ô tô"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-14",
+        "expected": "Đầu bếp",
+        "predicted": "Đầu bếp",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Đầu bếp"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-15",
+        "expected": "Thợ làm bánh",
+        "predicted": "Thợ làm bánh",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thợ làm bánh"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-16",
+        "expected": "Nông dân trồng trọt",
+        "predicted": "Nông dân trồng trọt",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Nông dân trồng trọt"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-17",
+        "expected": "Nhà báo",
+        "predicted": "Nhà báo",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Nhà báo"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-18",
+        "expected": "Luật sư",
+        "predicted": "Luật sư",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Luật sư"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-19",
+        "expected": "Lính cứu hỏa",
+        "predicted": "Lính cứu hỏa",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Lính cứu hỏa"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-20",
+        "expected": "Phi công dân dụng",
+        "predicted": "Phi công dân dụng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Phi công dân dụng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "careers-21",
+        "expected": "Bác sĩ thú y",
+        "predicted": "Bác sĩ thú y",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bác sĩ thú y"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-22",
+        "expected": "Kế toán",
+        "predicted": "Kế toán",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Kế toán"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-23",
+        "expected": "Thủ thư",
+        "predicted": "Thủ thư",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thủ thư"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-24",
+        "expected": "Nhiếp ảnh gia",
+        "predicted": "Nhiếp ảnh gia",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Nhiếp ảnh gia"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-25",
+        "expected": "Biên dịch viên",
+        "predicted": "Biên dịch viên",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Biên dịch viên"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-26",
+        "expected": "Phiên dịch viên",
+        "predicted": "Phiên dịch viên",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Phiên dịch viên"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-27",
+        "expected": "Thợ mộc",
+        "predicted": "Thợ mộc",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thợ mộc"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-28",
+        "expected": "Thợ hàn",
+        "predicted": "Thợ hàn",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thợ hàn"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-29",
+        "expected": "Thợ cắt tóc",
+        "predicted": "Thợ cắt tóc",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thợ cắt tóc"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-30",
+        "expected": "Nhân viên lễ tân khách sạn",
+        "predicted": "Nhân viên lễ tân khách sạn",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Nhân viên lễ tân khách sạn"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-31",
+        "expected": "Kiểm lâm",
+        "predicted": "Kiểm lâm",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Kiểm lâm"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "careers-32",
+        "expected": "Kỹ thuật viên xét nghiệm y tế",
+        "predicted": "Kỹ thuật viên xét nghiệm y tế",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Kỹ thuật viên xét nghiệm y tế"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      }
+    ]
+  },
+  {
+    "file": "food.json",
+    "domain": {
+      "id": "food",
+      "name": "Food World",
+      "description": "Food World: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+    },
+    "validation": {
+      "valid": true,
+      "issues": [
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-01",
+          "sampleIds": [
+            "food-01"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-02",
+          "sampleIds": [
+            "food-02"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-03",
+          "sampleIds": [
+            "food-03"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-04",
+          "sampleIds": [
+            "food-04"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-05",
+          "sampleIds": [
+            "food-05"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-06",
+          "sampleIds": [
+            "food-06"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-07",
+          "sampleIds": [
+            "food-07"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-08",
+          "sampleIds": [
+            "food-08"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-09",
+          "sampleIds": [
+            "food-09"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-10",
+          "sampleIds": [
+            "food-10"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-11",
+          "sampleIds": [
+            "food-11"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-12",
+          "sampleIds": [
+            "food-12"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-13",
+          "sampleIds": [
+            "food-13"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-14",
+          "sampleIds": [
+            "food-14"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-15",
+          "sampleIds": [
+            "food-15"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-16",
+          "sampleIds": [
+            "food-16"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-17",
+          "sampleIds": [
+            "food-17"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-18",
+          "sampleIds": [
+            "food-18"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-19",
+          "sampleIds": [
+            "food-19"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-20",
+          "sampleIds": [
+            "food-20"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-21",
+          "sampleIds": [
+            "food-21"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-22",
+          "sampleIds": [
+            "food-22"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-23",
+          "sampleIds": [
+            "food-23"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-24",
+          "sampleIds": [
+            "food-24"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-25",
+          "sampleIds": [
+            "food-25"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-26",
+          "sampleIds": [
+            "food-26"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-27",
+          "sampleIds": [
+            "food-27"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-28",
+          "sampleIds": [
+            "food-28"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-29",
+          "sampleIds": [
+            "food-29"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-30",
+          "sampleIds": [
+            "food-30"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-31",
+          "sampleIds": [
+            "food-31"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: food-32",
+          "sampleIds": [
+            "food-32"
+          ]
+        }
+      ],
+      "distinguishable": true,
+      "conflictingGroups": []
+    },
+    "statistics": {
+      "datasetSize": 32,
+      "attributes": 8,
+      "binaryQuestions": 98,
+      "sourceAverageQuestions": 1.6875,
+      "sourceRawEvents": 995,
+      "sourceSummarySteps": 157,
+      "rawEvents": 6313,
+      "summarySteps": 283,
+      "classes": 32,
+      "nodes": 63,
+      "leaves": 32,
+      "maxDepth": 6,
+      "samples": 32,
+      "averageQuestions": 5.09375,
+      "ambiguousLeaves": 0
+    },
+    "predictions": [
+      {
+        "id": "food-01",
+        "expected": "Phở bò",
+        "predicted": "Phở bò",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Phở bò"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-02",
+        "expected": "Bún bò Huế",
+        "predicted": "Bún bò Huế",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bún bò Huế"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-03",
+        "expected": "Bún riêu cua",
+        "predicted": "Bún riêu cua",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bún riêu cua"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-04",
+        "expected": "Bánh mì thịt",
+        "predicted": "Bánh mì thịt",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bánh mì thịt"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "food-05",
+        "expected": "Cơm tấm sườn",
+        "predicted": "Cơm tấm sườn",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Cơm tấm sườn"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-06",
+        "expected": "Cơm chiên trứng",
+        "predicted": "Cơm chiên trứng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Cơm chiên trứng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-07",
+        "expected": "Cháo gà",
+        "predicted": "Cháo gà",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Cháo gà"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "food-08",
+        "expected": "Gỏi cuốn tôm",
+        "predicted": "Gỏi cuốn tôm",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Gỏi cuốn tôm"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-09",
+        "expected": "Chả giò thịt",
+        "predicted": "Chả giò thịt",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Chả giò thịt"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-10",
+        "expected": "Bánh xèo tôm",
+        "predicted": "Bánh xèo tôm",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bánh xèo tôm"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-11",
+        "expected": "Bánh chưng",
+        "predicted": "Bánh chưng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bánh chưng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-12",
+        "expected": "Xôi đậu xanh",
+        "predicted": "Xôi đậu xanh",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xôi đậu xanh"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-13",
+        "expected": "Pizza phô mai",
+        "predicted": "Pizza phô mai",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Pizza phô mai"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-14",
+        "expected": "Spaghetti cà chua",
+        "predicted": "Spaghetti cà chua",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Spaghetti cà chua"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "food-15",
+        "expected": "Sushi cá hồi",
+        "predicted": "Sushi cá hồi",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Sushi cá hồi"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-16",
+        "expected": "Ramen thịt heo",
+        "predicted": "Ramen thịt heo",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ramen thịt heo"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "food-17",
+        "expected": "Hamburger bò",
+        "predicted": "Hamburger bò",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Hamburger bò"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "food-18",
+        "expected": "Khoai tây chiên",
+        "predicted": "Khoai tây chiên",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Khoai tây chiên"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-19",
+        "expected": "Salad rau dầu giấm",
+        "predicted": "Salad rau dầu giấm",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Salad rau dầu giấm"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "food-20",
+        "expected": "Đậu phụ sốt cà chua",
+        "predicted": "Đậu phụ sốt cà chua",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Đậu phụ sốt cà chua"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-21",
+        "expected": "Kem sữa",
+        "predicted": "Kem sữa",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Kem sữa"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-22",
+        "expected": "Sữa chua",
+        "predicted": "Sữa chua",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Sữa chua"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "food-23",
+        "expected": "Chè đậu đen",
+        "predicted": "Chè đậu đen",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Chè đậu đen"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "food-24",
+        "expected": "Bánh flan",
+        "predicted": "Bánh flan",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bánh flan"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-25",
+        "expected": "Pancake trứng sữa",
+        "predicted": "Pancake trứng sữa",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Pancake trứng sữa"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-26",
+        "expected": "Waffle Bỉ",
+        "predicted": "Waffle Bỉ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Waffle Bỉ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-27",
+        "expected": "Falafel đậu gà",
+        "predicted": "Falafel đậu gà",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Falafel đậu gà"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-28",
+        "expected": "Hummus đậu gà",
+        "predicted": "Hummus đậu gà",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Hummus đậu gà"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "food-29",
+        "expected": "Paella hải sản",
+        "predicted": "Paella hải sản",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Paella hải sản"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-30",
+        "expected": "Pad Thai tôm",
+        "predicted": "Pad Thai tôm",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Pad Thai tôm"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-31",
+        "expected": "Canh miso đậu phụ",
+        "predicted": "Canh miso đậu phụ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Canh miso đậu phụ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "food-32",
+        "expected": "Bánh bao nhân heo",
+        "predicted": "Bánh bao nhân heo",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bánh bao nhân heo"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      }
+    ]
+  },
+  {
+    "file": "geography.json",
+    "domain": {
+      "id": "geography",
+      "name": "Geography",
+      "description": "Geography: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+    },
+    "validation": {
+      "valid": true,
+      "issues": [
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-01",
+          "sampleIds": [
+            "geography-01"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-02",
+          "sampleIds": [
+            "geography-02"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-03",
+          "sampleIds": [
+            "geography-03"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-04",
+          "sampleIds": [
+            "geography-04"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-05",
+          "sampleIds": [
+            "geography-05"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-06",
+          "sampleIds": [
+            "geography-06"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-07",
+          "sampleIds": [
+            "geography-07"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-08",
+          "sampleIds": [
+            "geography-08"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-11",
+          "sampleIds": [
+            "geography-11"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-12",
+          "sampleIds": [
+            "geography-12"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-13",
+          "sampleIds": [
+            "geography-13"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-14",
+          "sampleIds": [
+            "geography-14"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-15",
+          "sampleIds": [
+            "geography-15"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-16",
+          "sampleIds": [
+            "geography-16"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-17",
+          "sampleIds": [
+            "geography-17"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-18",
+          "sampleIds": [
+            "geography-18"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-19",
+          "sampleIds": [
+            "geography-19"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-20",
+          "sampleIds": [
+            "geography-20"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-21",
+          "sampleIds": [
+            "geography-21"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-22",
+          "sampleIds": [
+            "geography-22"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-23",
+          "sampleIds": [
+            "geography-23"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-24",
+          "sampleIds": [
+            "geography-24"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-25",
+          "sampleIds": [
+            "geography-25"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-26",
+          "sampleIds": [
+            "geography-26"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-27",
+          "sampleIds": [
+            "geography-27"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-28",
+          "sampleIds": [
+            "geography-28"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-29",
+          "sampleIds": [
+            "geography-29"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-30",
+          "sampleIds": [
+            "geography-30"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-31",
+          "sampleIds": [
+            "geography-31"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-32",
+          "sampleIds": [
+            "geography-32"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-33",
+          "sampleIds": [
+            "geography-33"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: geography-34",
+          "sampleIds": [
+            "geography-34"
+          ]
+        }
+      ],
+      "distinguishable": true,
+      "conflictingGroups": []
+    },
+    "statistics": {
+      "datasetSize": 32,
+      "attributes": 8,
+      "binaryQuestions": 75,
+      "sourceAverageQuestions": 1.5625,
+      "sourceRawEvents": 533,
+      "sourceSummarySteps": 139,
+      "rawEvents": 4881,
+      "summarySteps": 283,
+      "classes": 32,
+      "nodes": 63,
+      "leaves": 32,
+      "maxDepth": 7,
+      "samples": 32,
+      "averageQuestions": 5.1875,
+      "ambiguousLeaves": 0
+    },
+    "predictions": [
+      {
+        "id": "geography-01",
+        "expected": "Việt Nam",
+        "predicted": "Việt Nam",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Việt Nam"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-02",
+        "expected": "Thái Lan",
+        "predicted": "Thái Lan",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thái Lan"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-03",
+        "expected": "Lào",
+        "predicted": "Lào",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Lào"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "geography-04",
+        "expected": "Nhật Bản",
+        "predicted": "Nhật Bản",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Nhật Bản"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-05",
+        "expected": "Indonesia",
+        "predicted": "Indonesia",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Indonesia"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "geography-06",
+        "expected": "Ấn Độ",
+        "predicted": "Ấn Độ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ấn Độ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-07",
+        "expected": "Trung Quốc",
+        "predicted": "Trung Quốc",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Trung Quốc"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-08",
+        "expected": "Mông Cổ",
+        "predicted": "Mông Cổ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Mông Cổ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "geography-11",
+        "expected": "Thụy Sĩ",
+        "predicted": "Thụy Sĩ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thụy Sĩ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-12",
+        "expected": "Ý",
+        "predicted": "Ý",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ý"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-13",
+        "expected": "Anh quốc",
+        "predicted": "Anh quốc",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Anh quốc"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "geography-14",
+        "expected": "Ai Cập",
+        "predicted": "Ai Cập",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ai Cập"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-15",
+        "expected": "Kenya",
+        "predicted": "Kenya",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Kenya"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "geography-16",
+        "expected": "Nam Phi",
+        "predicted": "Nam Phi",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Nam Phi"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-17",
+        "expected": "Canada",
+        "predicted": "Canada",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Canada"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "geography-18",
+        "expected": "Brazil",
+        "predicted": "Brazil",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Brazil"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-19",
+        "expected": "Australia",
+        "predicted": "Australia",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Australia"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-20",
+        "expected": "New Zealand",
+        "predicted": "New Zealand",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "New Zealand"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-21",
+        "expected": "Hoa Kỳ",
+        "predicted": "Hoa Kỳ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Hoa Kỳ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "geography-22",
+        "expected": "Mexico",
+        "predicted": "Mexico",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Mexico"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-23",
+        "expected": "Ecuador",
+        "predicted": "Ecuador",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ecuador"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-24",
+        "expected": "Chile",
+        "predicted": "Chile",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Chile"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "geography-25",
+        "expected": "Argentina",
+        "predicted": "Argentina",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Argentina"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "geography-26",
+        "expected": "Bolivia",
+        "predicted": "Bolivia",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bolivia"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-27",
+        "expected": "Nepal",
+        "predicted": "Nepal",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Nepal"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "geography-28",
+        "expected": "Bangladesh",
+        "predicted": "Bangladesh",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bangladesh"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-29",
+        "expected": "Sri Lanka",
+        "predicted": "Sri Lanka",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Sri Lanka"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "geography-30",
+        "expected": "Iceland",
+        "predicted": "Iceland",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Iceland"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 7
+      },
+      {
+        "id": "geography-31",
+        "expected": "Na Uy",
+        "predicted": "Na Uy",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Na Uy"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 7
+      },
+      {
+        "id": "geography-32",
+        "expected": "Phần Lan",
+        "predicted": "Phần Lan",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Phần Lan"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-33",
+        "expected": "Morocco",
+        "predicted": "Morocco",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Morocco"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "geography-34",
+        "expected": "Madagascar",
+        "predicted": "Madagascar",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Madagascar"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      }
+    ]
+  },
+  {
+    "file": "technology.json",
+    "domain": {
+      "id": "technology",
+      "name": "Technology",
+      "description": "Technology: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+    },
+    "validation": {
+      "valid": true,
+      "issues": [
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-01",
+          "sampleIds": [
+            "technology-01"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-02",
+          "sampleIds": [
+            "technology-02"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-03",
+          "sampleIds": [
+            "technology-03"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-04",
+          "sampleIds": [
+            "technology-04"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-05",
+          "sampleIds": [
+            "technology-05"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-06",
+          "sampleIds": [
+            "technology-06"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-07",
+          "sampleIds": [
+            "technology-07"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-08",
+          "sampleIds": [
+            "technology-08"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-09",
+          "sampleIds": [
+            "technology-09"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-10",
+          "sampleIds": [
+            "technology-10"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-11",
+          "sampleIds": [
+            "technology-11"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-12",
+          "sampleIds": [
+            "technology-12"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-13",
+          "sampleIds": [
+            "technology-13"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-14",
+          "sampleIds": [
+            "technology-14"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-15",
+          "sampleIds": [
+            "technology-15"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-16",
+          "sampleIds": [
+            "technology-16"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-17",
+          "sampleIds": [
+            "technology-17"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-18",
+          "sampleIds": [
+            "technology-18"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-19",
+          "sampleIds": [
+            "technology-19"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-22",
+          "sampleIds": [
+            "technology-22"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-23",
+          "sampleIds": [
+            "technology-23"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-24",
+          "sampleIds": [
+            "technology-24"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-25",
+          "sampleIds": [
+            "technology-25"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-26",
+          "sampleIds": [
+            "technology-26"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-27",
+          "sampleIds": [
+            "technology-27"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-28",
+          "sampleIds": [
+            "technology-28"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-29",
+          "sampleIds": [
+            "technology-29"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-30",
+          "sampleIds": [
+            "technology-30"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-31",
+          "sampleIds": [
+            "technology-31"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-32",
+          "sampleIds": [
+            "technology-32"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-33",
+          "sampleIds": [
+            "technology-33"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: technology-34",
+          "sampleIds": [
+            "technology-34"
+          ]
+        }
+      ],
+      "distinguishable": true,
+      "conflictingGroups": []
+    },
+    "statistics": {
+      "datasetSize": 32,
+      "attributes": 8,
+      "binaryQuestions": 75,
+      "sourceAverageQuestions": 1.59375,
+      "sourceRawEvents": 747,
+      "sourceSummarySteps": 145,
+      "rawEvents": 4889,
+      "summarySteps": 283,
+      "classes": 32,
+      "nodes": 63,
+      "leaves": 32,
+      "maxDepth": 6,
+      "samples": 32,
+      "averageQuestions": 5.0625,
+      "ambiguousLeaves": 0
+    },
+    "predictions": [
+      {
+        "id": "technology-01",
+        "expected": "Máy tính để bàn",
+        "predicted": "Máy tính để bàn",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy tính để bàn"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "technology-02",
+        "expected": "Laptop",
+        "predicted": "Laptop",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Laptop"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-03",
+        "expected": "Máy tính bảng",
+        "predicted": "Máy tính bảng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy tính bảng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-04",
+        "expected": "Điện thoại thông minh",
+        "predicted": "Điện thoại thông minh",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Điện thoại thông minh"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-05",
+        "expected": "Đồng hồ thông minh",
+        "predicted": "Đồng hồ thông minh",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Đồng hồ thông minh"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "technology-06",
+        "expected": "Máy đọc sách",
+        "predicted": "Máy đọc sách",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy đọc sách"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-07",
+        "expected": "Máy in laser",
+        "predicted": "Máy in laser",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy in laser"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-08",
+        "expected": "Máy quét phẳng",
+        "predicted": "Máy quét phẳng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy quét phẳng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-09",
+        "expected": "Máy chiếu",
+        "predicted": "Máy chiếu",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy chiếu"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-10",
+        "expected": "Màn hình máy tính",
+        "predicted": "Màn hình máy tính",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Màn hình máy tính"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-11",
+        "expected": "Tivi thông minh",
+        "predicted": "Tivi thông minh",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Tivi thông minh"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-12",
+        "expected": "Loa Bluetooth",
+        "predicted": "Loa Bluetooth",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Loa Bluetooth"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-13",
+        "expected": "Tai nghe Bluetooth",
+        "predicted": "Tai nghe Bluetooth",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Tai nghe Bluetooth"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-14",
+        "expected": "Micro USB",
+        "predicted": "Micro USB",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Micro USB"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-15",
+        "expected": "Webcam USB",
+        "predicted": "Webcam USB",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Webcam USB"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-16",
+        "expected": "Máy ảnh mirrorless",
+        "predicted": "Máy ảnh mirrorless",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy ảnh mirrorless"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-17",
+        "expected": "Camera an ninh IP",
+        "predicted": "Camera an ninh IP",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Camera an ninh IP"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "technology-18",
+        "expected": "Bộ định tuyến WiFi",
+        "predicted": "Bộ định tuyến WiFi",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bộ định tuyến WiFi"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-19",
+        "expected": "Switch mạng",
+        "predicted": "Switch mạng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Switch mạng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-22",
+        "expected": "Máy chơi game cầm tay",
+        "predicted": "Máy chơi game cầm tay",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy chơi game cầm tay"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-23",
+        "expected": "Kính VR độc lập",
+        "predicted": "Kính VR độc lập",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Kính VR độc lập"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-24",
+        "expected": "Robot hút bụi",
+        "predicted": "Robot hút bụi",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Robot hút bụi"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-25",
+        "expected": "Bàn phím USB",
+        "predicted": "Bàn phím USB",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bàn phím USB"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-26",
+        "expected": "Chuột quang USB",
+        "predicted": "Chuột quang USB",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Chuột quang USB"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-27",
+        "expected": "Bảng vẽ đồ họa không màn hình",
+        "predicted": "Bảng vẽ đồ họa không màn hình",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bảng vẽ đồ họa không màn hình"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-28",
+        "expected": "Máy in 3D FDM để bàn",
+        "predicted": "Máy in 3D FDM để bàn",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy in 3D FDM để bàn"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-29",
+        "expected": "Máy quét mã vạch USB",
+        "predicted": "Máy quét mã vạch USB",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy quét mã vạch USB"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "technology-30",
+        "expected": "Loa thông minh",
+        "predicted": "Loa thông minh",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Loa thông minh"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "technology-31",
+        "expected": "Máy ghi âm cầm tay",
+        "predicted": "Máy ghi âm cầm tay",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy ghi âm cầm tay"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-32",
+        "expected": "Camera hành trình ô tô",
+        "predicted": "Camera hành trình ô tô",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Camera hành trình ô tô"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "technology-33",
+        "expected": "Bộ phát WiFi di động",
+        "predicted": "Bộ phát WiFi di động",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Bộ phát WiFi di động"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "technology-34",
+        "expected": "Ổ lưu trữ NAS",
+        "predicted": "Ổ lưu trữ NAS",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ổ lưu trữ NAS"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      }
+    ]
+  },
+  {
+    "file": "transport.json",
+    "domain": {
+      "id": "transport",
+      "name": "Transportation",
+      "description": "Transportation: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+    },
+    "validation": {
+      "valid": true,
+      "issues": [
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-01",
+          "sampleIds": [
+            "transport-01"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-02",
+          "sampleIds": [
+            "transport-02"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-03",
+          "sampleIds": [
+            "transport-03"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-04",
+          "sampleIds": [
+            "transport-04"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-05",
+          "sampleIds": [
+            "transport-05"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-06",
+          "sampleIds": [
+            "transport-06"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-07",
+          "sampleIds": [
+            "transport-07"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-08",
+          "sampleIds": [
+            "transport-08"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-09",
+          "sampleIds": [
+            "transport-09"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-10",
+          "sampleIds": [
+            "transport-10"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-13",
+          "sampleIds": [
+            "transport-13"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-14",
+          "sampleIds": [
+            "transport-14"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-15",
+          "sampleIds": [
+            "transport-15"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-16",
+          "sampleIds": [
+            "transport-16"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-17",
+          "sampleIds": [
+            "transport-17"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-18",
+          "sampleIds": [
+            "transport-18"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-19",
+          "sampleIds": [
+            "transport-19"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-20",
+          "sampleIds": [
+            "transport-20"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-21",
+          "sampleIds": [
+            "transport-21"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-22",
+          "sampleIds": [
+            "transport-22"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-23",
+          "sampleIds": [
+            "transport-23"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-24",
+          "sampleIds": [
+            "transport-24"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-25",
+          "sampleIds": [
+            "transport-25"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-26",
+          "sampleIds": [
+            "transport-26"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-27",
+          "sampleIds": [
+            "transport-27"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-28",
+          "sampleIds": [
+            "transport-28"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-29",
+          "sampleIds": [
+            "transport-29"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-30",
+          "sampleIds": [
+            "transport-30"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-31",
+          "sampleIds": [
+            "transport-31"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-32",
+          "sampleIds": [
+            "transport-32"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-33",
+          "sampleIds": [
+            "transport-33"
+          ]
+        },
+        {
+          "code": "UNVERIFIED",
+          "severity": "warning",
+          "message": "Chưa kiểm chứng từng ô: transport-34",
+          "sampleIds": [
+            "transport-34"
+          ]
+        }
+      ],
+      "distinguishable": true,
+      "conflictingGroups": []
+    },
+    "statistics": {
+      "datasetSize": 32,
+      "attributes": 8,
+      "binaryQuestions": 64,
+      "sourceAverageQuestions": 2.09375,
+      "sourceRawEvents": 809,
+      "sourceSummarySteps": 169,
+      "rawEvents": 4205,
+      "summarySteps": 283,
+      "classes": 32,
+      "nodes": 63,
+      "leaves": 32,
+      "maxDepth": 6,
+      "samples": 32,
+      "averageQuestions": 5.09375,
+      "ambiguousLeaves": 0
+    },
+    "predictions": [
+      {
+        "id": "transport-01",
+        "expected": "Xe đạp",
+        "predicted": "Xe đạp",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe đạp"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-02",
+        "expected": "Xe đạp điện",
+        "predicted": "Xe đạp điện",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe đạp điện"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-03",
+        "expected": "Xe máy xăng",
+        "predicted": "Xe máy xăng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe máy xăng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-04",
+        "expected": "Ô tô con xăng",
+        "predicted": "Ô tô con xăng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ô tô con xăng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-05",
+        "expected": "Ô tô điện",
+        "predicted": "Ô tô điện",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ô tô điện"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-06",
+        "expected": "Xe buýt diesel",
+        "predicted": "Xe buýt diesel",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe buýt diesel"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "transport-07",
+        "expected": "Xe tải nhẹ",
+        "predicted": "Xe tải nhẹ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe tải nhẹ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-08",
+        "expected": "Xe cứu thương",
+        "predicted": "Xe cứu thương",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe cứu thương"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-09",
+        "expected": "Xe cứu hỏa",
+        "predicted": "Xe cứu hỏa",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe cứu hỏa"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "transport-10",
+        "expected": "Tàu hỏa diesel",
+        "predicted": "Tàu hỏa diesel",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Tàu hỏa diesel"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "transport-13",
+        "expected": "Thuyền kayak",
+        "predicted": "Thuyền kayak",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thuyền kayak"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-14",
+        "expected": "Thuyền buồm",
+        "predicted": "Thuyền buồm",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thuyền buồm"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-15",
+        "expected": "Phà chở ô tô",
+        "predicted": "Phà chở ô tô",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Phà chở ô tô"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "transport-16",
+        "expected": "Tàu chở hàng",
+        "predicted": "Tàu chở hàng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Tàu chở hàng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-17",
+        "expected": "Tàu ngầm",
+        "predicted": "Tàu ngầm",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Tàu ngầm"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-18",
+        "expected": "Máy bay chở khách",
+        "predicted": "Máy bay chở khách",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy bay chở khách"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-19",
+        "expected": "Trực thăng cứu hộ",
+        "predicted": "Trực thăng cứu hộ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Trực thăng cứu hộ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-20",
+        "expected": "Khinh khí cầu",
+        "predicted": "Khinh khí cầu",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Khinh khí cầu"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      },
+      {
+        "id": "transport-21",
+        "expected": "Scooter điện đứng",
+        "predicted": "Scooter điện đứng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Scooter điện đứng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "transport-22",
+        "expected": "Xe máy điện",
+        "predicted": "Xe máy điện",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe máy điện"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "transport-23",
+        "expected": "Xe đạp đôi",
+        "predicted": "Xe đạp đôi",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe đạp đôi"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-24",
+        "expected": "Xe ba bánh đạp chở hàng",
+        "predicted": "Xe ba bánh đạp chở hàng",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe ba bánh đạp chở hàng"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-25",
+        "expected": "Xe lăn tay",
+        "predicted": "Xe lăn tay",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe lăn tay"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-26",
+        "expected": "Xe lăn điện",
+        "predicted": "Xe lăn điện",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe lăn điện"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-27",
+        "expected": "Xe buýt điện",
+        "predicted": "Xe buýt điện",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe buýt điện"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-28",
+        "expected": "Xe tải nặng diesel",
+        "predicted": "Xe tải nặng diesel",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe tải nặng diesel"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-29",
+        "expected": "Xe cẩu tự hành",
+        "predicted": "Xe cẩu tự hành",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Xe cẩu tự hành"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-30",
+        "expected": "Tàu hỏa điện",
+        "predicted": "Tàu hỏa điện",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Tàu hỏa điện"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-31",
+        "expected": "Ca nô máy",
+        "predicted": "Ca nô máy",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Ca nô máy"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 6
+      },
+      {
+        "id": "transport-32",
+        "expected": "Thuyền chèo giải trí",
+        "predicted": "Thuyền chèo giải trí",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Thuyền chèo giải trí"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-33",
+        "expected": "Máy bay cánh quạt nhỏ",
+        "predicted": "Máy bay cánh quạt nhỏ",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Máy bay cánh quạt nhỏ"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 5
+      },
+      {
+        "id": "transport-34",
+        "expected": "Drone quadcopter",
+        "predicted": "Drone quadcopter",
+        "distinguishable": true,
+        "correct": true,
+        "candidates": [
+          "Drone quadcopter"
+        ],
+        "ambiguous": false,
+        "fallback": false,
+        "reason": "pure",
+        "questions": 4
+      }
+    ]
+  }
+]

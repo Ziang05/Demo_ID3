@@ -1,0 +1,28 @@
+{
+  "domain": {
+    "id": "empty",
+    "name": "empty",
+    "description": "Benchmark với expected tính tay, không dùng engine."
+  },
+  "features": [
+    {
+      "key": "a",
+      "label": "a",
+      "question": "a?",
+      "values": [
+        "0",
+        "1"
+      ],
+      "description": "Categorical benchmark attribute."
+    }
+  ],
+  "samples": [],
+  "provenance": {
+    "kind": "benchmark",
+    "sources": [],
+    "conventions": [
+      "Tie: schema order; majority: Unicode ascending."
+    ],
+    "notes": "Expected values tính độc lập bằng log2 và đếm tay; xem expected.json và README.md."
+  }
+}

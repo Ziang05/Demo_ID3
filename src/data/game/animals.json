@@ -1,0 +1,809 @@
+{
+  "domain": {
+    "id": "animals",
+    "name": "Animal World",
+    "description": "Animal World: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+  },
+  "features": [
+    {
+      "key": "group",
+      "label": "Nhóm động vật",
+      "question": "Nhóm động vật của đối tượng thuộc nhóm nào?",
+      "values": [
+        "thú",
+        "chim",
+        "bò sát",
+        "lưỡng cư",
+        "cá",
+        "côn trùng",
+        "hình nhện",
+        "thân mềm",
+        "giun đốt"
+      ],
+      "description": "Nhóm động vật. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "habitat",
+      "label": "Môi trường hoạt động chính",
+      "question": "Môi trường hoạt động chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "cạn",
+        "băng biển",
+        "biển",
+        "cạn và không trung",
+        "biển và băng",
+        "nước ngọt và cạn",
+        "nước ngọt"
+      ],
+      "description": "Môi trường hoạt động chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "diet",
+      "label": "Thức ăn chính",
+      "question": "Thức ăn chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "thực vật",
+        "thịt",
+        "tạp",
+        "tre",
+        "giáp xác nhỏ",
+        "quả",
+        "mật hoa",
+        "mật và phấn hoa",
+        "mùn hữu cơ"
+      ],
+      "description": "Thức ăn chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "legs",
+      "label": "Số chân vận động",
+      "question": "Số chân vận động của đối tượng thuộc nhóm nào?",
+      "values": [
+        "4",
+        "0",
+        "2",
+        "6",
+        "8"
+      ],
+      "description": "Số chân vận động. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "cover",
+      "label": "Lớp phủ cơ thể",
+      "question": "Lớp phủ cơ thể của đối tượng thuộc nhóm nào?",
+      "values": [
+        "lông thưa",
+        "lông ngắn",
+        "lông",
+        "da trơn",
+        "lông và màng",
+        "lông vũ",
+        "vảy",
+        "mai và vảy",
+        "da ẩm",
+        "vảy trên cánh",
+        "vỏ kitin",
+        "da mềm"
+      ],
+      "description": "Lớp phủ cơ thể. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "flight",
+      "label": "Khả năng bay chủ động",
+      "question": "Khả năng bay chủ động của đối tượng thuộc nhóm nào?",
+      "values": [
+        "không",
+        "có",
+        "hạn chế"
+      ],
+      "description": "Khả năng bay chủ động. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "reproduction",
+      "label": "Sinh sản",
+      "question": "Sinh sản của đối tượng thuộc nhóm nào?",
+      "values": [
+        "đẻ con",
+        "đẻ trứng"
+      ],
+      "description": "Sinh sản. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "social",
+      "label": "Tập tính xã hội điển hình",
+      "question": "Tập tính xã hội điển hình của đối tượng thuộc nhóm nào?",
+      "values": [
+        "bầy đàn",
+        "đơn độc",
+        "xã hội",
+        "linh hoạt",
+        "đôi",
+        "đơn độc hoặc đôi"
+      ],
+      "description": "Tập tính xã hội điển hình. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "size",
+      "label": "Kích thước trưởng thành",
+      "question": "Kích thước trưởng thành của đối tượng thuộc nhóm nào?",
+      "values": [
+        "rất lớn",
+        "lớn",
+        "vừa",
+        "nhỏ",
+        "rất nhỏ"
+      ],
+      "description": "Kích thước trưởng thành. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    }
+  ],
+  "samples": [
+    {
+      "id": "animals-01",
+      "label": "Voi châu Phi",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "thực vật",
+        "legs": "4",
+        "cover": "lông thưa",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "bầy đàn",
+        "size": "rất lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-02",
+      "label": "Hươu cao cổ",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "thực vật",
+        "legs": "4",
+        "cover": "lông ngắn",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "bầy đàn",
+        "size": "rất lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-03",
+      "label": "Sư tử",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "thịt",
+        "legs": "4",
+        "cover": "lông ngắn",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "bầy đàn",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-04",
+      "label": "Hổ",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "thịt",
+        "legs": "4",
+        "cover": "lông ngắn",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "đơn độc",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-05",
+      "label": "Chó nhà",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "tạp",
+        "legs": "4",
+        "cover": "lông",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "xã hội",
+        "size": "vừa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-06",
+      "label": "Mèo nhà",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "thịt",
+        "legs": "4",
+        "cover": "lông",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "linh hoạt",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-09",
+      "label": "Thỏ châu Âu",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "thực vật",
+        "legs": "4",
+        "cover": "lông",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "xã hội",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-10",
+      "label": "Gấu trúc lớn",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "tre",
+        "legs": "4",
+        "cover": "lông",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "đơn độc",
+        "size": "vừa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-11",
+      "label": "Gấu nâu",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "tạp",
+        "legs": "4",
+        "cover": "lông",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "đơn độc",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-12",
+      "label": "Gấu Bắc Cực",
+      "attributes": {
+        "group": "thú",
+        "habitat": "băng biển",
+        "diet": "thịt",
+        "legs": "4",
+        "cover": "lông",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "đơn độc",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-13",
+      "label": "Cá heo mũi chai",
+      "attributes": {
+        "group": "thú",
+        "habitat": "biển",
+        "diet": "thịt",
+        "legs": "0",
+        "cover": "da trơn",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "bầy đàn",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-14",
+      "label": "Cá voi xanh",
+      "attributes": {
+        "group": "thú",
+        "habitat": "biển",
+        "diet": "giáp xác nhỏ",
+        "legs": "0",
+        "cover": "da trơn",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "linh hoạt",
+        "size": "rất lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-15",
+      "label": "Dơi quạ",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn và không trung",
+        "diet": "quả",
+        "legs": "2",
+        "cover": "lông và màng",
+        "flight": "có",
+        "reproduction": "đẻ con",
+        "social": "bầy đàn",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-16",
+      "label": "Chuột túi đỏ",
+      "attributes": {
+        "group": "thú",
+        "habitat": "cạn",
+        "diet": "thực vật",
+        "legs": "2",
+        "cover": "lông",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "bầy đàn",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-17",
+      "label": "Đại bàng vàng",
+      "attributes": {
+        "group": "chim",
+        "habitat": "cạn và không trung",
+        "diet": "thịt",
+        "legs": "2",
+        "cover": "lông vũ",
+        "flight": "có",
+        "reproduction": "đẻ trứng",
+        "social": "đôi",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-18",
+      "label": "Cú lợn",
+      "attributes": {
+        "group": "chim",
+        "habitat": "cạn và không trung",
+        "diet": "thịt",
+        "legs": "2",
+        "cover": "lông vũ",
+        "flight": "có",
+        "reproduction": "đẻ trứng",
+        "social": "đơn độc hoặc đôi",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-19",
+      "label": "Chim cánh cụt hoàng đế",
+      "attributes": {
+        "group": "chim",
+        "habitat": "biển và băng",
+        "diet": "thịt",
+        "legs": "2",
+        "cover": "lông vũ",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "bầy đàn",
+        "size": "vừa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-20",
+      "label": "Đà điểu",
+      "attributes": {
+        "group": "chim",
+        "habitat": "cạn",
+        "diet": "tạp",
+        "legs": "2",
+        "cover": "lông vũ",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "bầy đàn",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-21",
+      "label": "Vịt nhà",
+      "attributes": {
+        "group": "chim",
+        "habitat": "nước ngọt và cạn",
+        "diet": "tạp",
+        "legs": "2",
+        "cover": "lông vũ",
+        "flight": "hạn chế",
+        "reproduction": "đẻ trứng",
+        "social": "bầy đàn",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-22",
+      "label": "Gà nhà",
+      "attributes": {
+        "group": "chim",
+        "habitat": "cạn",
+        "diet": "tạp",
+        "legs": "2",
+        "cover": "lông vũ",
+        "flight": "hạn chế",
+        "reproduction": "đẻ trứng",
+        "social": "bầy đàn",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-23",
+      "label": "Cá sấu sông Nile",
+      "attributes": {
+        "group": "bò sát",
+        "habitat": "nước ngọt và cạn",
+        "diet": "thịt",
+        "legs": "4",
+        "cover": "vảy",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "linh hoạt",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-24",
+      "label": "Rùa xanh",
+      "attributes": {
+        "group": "bò sát",
+        "habitat": "biển",
+        "diet": "thực vật",
+        "legs": "4",
+        "cover": "mai và vảy",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "đơn độc",
+        "size": "vừa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-25",
+      "label": "Trăn Miến Điện",
+      "attributes": {
+        "group": "bò sát",
+        "habitat": "nước ngọt và cạn",
+        "diet": "thịt",
+        "legs": "0",
+        "cover": "vảy",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "đơn độc",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-26",
+      "label": "Ếch đồng",
+      "attributes": {
+        "group": "lưỡng cư",
+        "habitat": "nước ngọt và cạn",
+        "diet": "thịt",
+        "legs": "4",
+        "cover": "da ẩm",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "linh hoạt",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-27",
+      "label": "Cá mập trắng",
+      "attributes": {
+        "group": "cá",
+        "habitat": "biển",
+        "diet": "thịt",
+        "legs": "0",
+        "cover": "vảy",
+        "flight": "không",
+        "reproduction": "đẻ con",
+        "social": "đơn độc",
+        "size": "lớn"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-28",
+      "label": "Cá vàng",
+      "attributes": {
+        "group": "cá",
+        "habitat": "nước ngọt",
+        "diet": "tạp",
+        "legs": "0",
+        "cover": "vảy",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "linh hoạt",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-29",
+      "label": "Bướm cải",
+      "attributes": {
+        "group": "côn trùng",
+        "habitat": "cạn và không trung",
+        "diet": "mật hoa",
+        "legs": "6",
+        "cover": "vảy trên cánh",
+        "flight": "có",
+        "reproduction": "đẻ trứng",
+        "social": "đơn độc",
+        "size": "rất nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-30",
+      "label": "Ong mật",
+      "attributes": {
+        "group": "côn trùng",
+        "habitat": "cạn và không trung",
+        "diet": "mật và phấn hoa",
+        "legs": "6",
+        "cover": "vỏ kitin",
+        "flight": "có",
+        "reproduction": "đẻ trứng",
+        "social": "bầy đàn",
+        "size": "rất nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-31",
+      "label": "Nhện nhà",
+      "attributes": {
+        "group": "hình nhện",
+        "habitat": "cạn",
+        "diet": "thịt",
+        "legs": "8",
+        "cover": "vỏ kitin",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "đơn độc",
+        "size": "rất nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-32",
+      "label": "Bạch tuộc thường",
+      "attributes": {
+        "group": "thân mềm",
+        "habitat": "biển",
+        "diet": "thịt",
+        "legs": "0",
+        "cover": "da mềm",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "đơn độc",
+        "size": "vừa"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "animals-33",
+      "label": "Kỳ giông Axolotl",
+      "attributes": {
+        "group": "lưỡng cư",
+        "habitat": "nước ngọt",
+        "diet": "thịt",
+        "legs": "4",
+        "cover": "da ẩm",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "đơn độc",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "animals-34",
+      "label": "Giun đất",
+      "attributes": {
+        "group": "giun đốt",
+        "habitat": "cạn",
+        "diet": "mùn hữu cơ",
+        "legs": "0",
+        "cover": "da ẩm",
+        "flight": "không",
+        "reproduction": "đẻ trứng",
+        "social": "đơn độc",
+        "size": "nhỏ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    }
+  ],
+  "provenance": {
+    "kind": "authored",
+    "sources": [
+      {
+        "title": "TNC — Animal Classification Chart",
+        "url": "https://www.tnc.org.hk/content/dam/tnc/nature/en/documents/TNC_HK_R2R_Eng_IS_combine.pdf",
+        "notes": "Tham khảo nhóm động vật; chưa kiểm tra từng loài/ô."
+      },
+      {
+        "title": "Australian Museum — Earthworms",
+        "url": "https://australian.museum/learn/animals/worms/australian-earthworms/",
+        "notes": "Tham khảo mô tả và nhóm phân loại; không xác minh độc lập toàn bộ thuộc tính của các mẫu mới."
+      },
+      {
+        "title": "Royal Veterinary College — Axolotl care",
+        "url": "https://www.rvc.ac.uk/Media/Default/Beaumont%20Sainsbury%20Animal%20Hospital/EXOTICS/Animal%20Care%20Factsheets/Axolotl%20care%20sheet%202023%20vb.pdf",
+        "notes": "Tham khảo mô tả và nhóm phân loại; không xác minh độc lập toàn bộ thuộc tính của các mẫu mới."
+      }
+    ],
+    "conventions": [
+      "Mô tả cá thể trưởng thành; chân không tính cánh, vây hay tay xúc tu.",
+      "Kích thước xấp xỉ theo chiều dài toàn thân kể cả đuôi, không dùng sải cánh; hươu cao cổ và chim không bay dùng chiều cao đứng. Rất nhỏ <10cm, nhỏ 10cm–<1m, vừa 1–<2m, lớn 2–<5m, rất lớn >=5m. Các ngưỡng biến thiên theo loài/cá thể nên cần review.",
+      "Thức ăn là nhóm nổi bật, không khẳng định độc quyền. Nhóm động vật theo cách gọi phổ thông, không là cây phát sinh chủng loại.",
+      "Axolotl trưởng thành sống dưới nước, ăn động vật nhỏ. Giun đất minh họa cá thể trưởng thành dài từ 10cm, sống trong đất ẩm và ăn vật chất hữu cơ phân hủy; chân không tính đốt cơ thể.",
+      "Chó nhà chọn cá thể cỡ vừa. Rùa xanh trưởng thành thường khoảng 1m, ranh giới nhóm kích thước cần review."
+    ],
+    "notes": "Bộ dữ liệu giáo dục tự biên soạn, 32 đối tượng. Các mẫu trùng vector không phân biệt được đã bị loại khỏi dự án. Nguồn hỗ trợ tham khảo, không chứng nhận toàn bộ ô; cần review dữ kiện và quy ước trước khi dùng như dữ liệu thực tế."
+  }
+}

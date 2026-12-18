@@ -1,0 +1,781 @@
+{
+  "domain": {
+    "id": "technology",
+    "name": "Technology",
+    "description": "Technology: 32 đối tượng dùng gameplay, hỗ trợ cấp Master."
+  },
+  "features": [
+    {
+      "key": "role",
+      "label": "Vai trò chính",
+      "question": "Vai trò chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "tính toán",
+        "liên lạc",
+        "theo dõi",
+        "đọc nội dung",
+        "in ấn",
+        "số hóa",
+        "trình chiếu",
+        "hiển thị",
+        "giải trí",
+        "phát âm thanh",
+        "thu âm",
+        "ghi hình",
+        "giám sát",
+        "kết nối mạng",
+        "lưu trữ",
+        "làm sạch",
+        "nhập liệu",
+        "chế tạo"
+      ],
+      "description": "Vai trò chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "portable",
+      "label": "Di động khi dùng",
+      "question": "Di động khi dùng của đối tượng thuộc nhóm nào?",
+      "values": [
+        "không",
+        "có"
+      ],
+      "description": "Di động khi dùng. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "display",
+      "label": "Màn hình tích hợp",
+      "question": "Màn hình tích hợp của đối tượng thuộc nhóm nào?",
+      "values": [
+        "không",
+        "có"
+      ],
+      "description": "Màn hình tích hợp. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "input",
+      "label": "Cách nhận dữ liệu chính",
+      "question": "Cách nhận dữ liệu chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "bàn phím chuột",
+        "bàn phím touchpad",
+        "cảm ứng",
+        "cảm ứng cảm biến",
+        "lệnh in",
+        "ảnh giấy",
+        "tín hiệu video",
+        "remote mạng",
+        "tín hiệu âm thanh",
+        "âm thanh",
+        "ánh sáng",
+        "gói mạng",
+        "dữ liệu số",
+        "nút bấm",
+        "tay cầm cảm biến",
+        "cảm biến",
+        "phím bấm",
+        "chuyển động và nút bấm",
+        "bút cảm ứng",
+        "giọng nói"
+      ],
+      "description": "Cách nhận dữ liệu chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "output",
+      "label": "Đầu ra chính",
+      "question": "Đầu ra chính của đối tượng thuộc nhóm nào?",
+      "values": [
+        "dữ liệu số",
+        "âm thanh hình ảnh",
+        "hiển thị rung",
+        "mực điện tử",
+        "giấy",
+        "hình chiếu",
+        "hình ảnh",
+        "âm thanh",
+        "video mạng",
+        "gói mạng",
+        "không gian ảo",
+        "chuyển động hút",
+        "vật thể"
+      ],
+      "description": "Đầu ra chính. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "power",
+      "label": "Nguồn năng lượng",
+      "question": "Nguồn năng lượng của đối tượng thuộc nhóm nào?",
+      "values": [
+        "điện lưới",
+        "pin sạc",
+        "USB",
+        "nguồn xe"
+      ],
+      "description": "Nguồn năng lượng. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "network",
+      "label": "Kết nối thường dùng",
+      "question": "Kết nối thường dùng của đối tượng thuộc nhóm nào?",
+      "values": [
+        "LAN WiFi",
+        "WiFi",
+        "di động WiFi",
+        "Bluetooth",
+        "LAN USB",
+        "USB",
+        "HDMI",
+        "WiFi HDMI",
+        "USB WiFi",
+        "LAN"
+      ],
+      "description": "Kết nối thường dùng. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    },
+    {
+      "key": "use",
+      "label": "Bối cảnh sử dụng",
+      "question": "Bối cảnh sử dụng của đối tượng thuộc nhóm nào?",
+      "values": [
+        "cá nhân",
+        "đeo người",
+        "văn phòng",
+        "phòng học",
+        "gia đình",
+        "ngoài trời",
+        "bán lẻ",
+        "trên xe"
+      ],
+      "description": "Bối cảnh sử dụng. Phân loại theo quy ước domain, không dùng tên hay định danh."
+    }
+  ],
+  "samples": [
+    {
+      "id": "technology-01",
+      "label": "Máy tính để bàn",
+      "attributes": {
+        "role": "tính toán",
+        "portable": "không",
+        "display": "không",
+        "input": "bàn phím chuột",
+        "output": "dữ liệu số",
+        "power": "điện lưới",
+        "network": "LAN WiFi",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-02",
+      "label": "Laptop",
+      "attributes": {
+        "role": "tính toán",
+        "portable": "có",
+        "display": "có",
+        "input": "bàn phím touchpad",
+        "output": "dữ liệu số",
+        "power": "pin sạc",
+        "network": "WiFi",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-03",
+      "label": "Máy tính bảng",
+      "attributes": {
+        "role": "tính toán",
+        "portable": "có",
+        "display": "có",
+        "input": "cảm ứng",
+        "output": "dữ liệu số",
+        "power": "pin sạc",
+        "network": "WiFi",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-04",
+      "label": "Điện thoại thông minh",
+      "attributes": {
+        "role": "liên lạc",
+        "portable": "có",
+        "display": "có",
+        "input": "cảm ứng",
+        "output": "âm thanh hình ảnh",
+        "power": "pin sạc",
+        "network": "di động WiFi",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-05",
+      "label": "Đồng hồ thông minh",
+      "attributes": {
+        "role": "theo dõi",
+        "portable": "có",
+        "display": "có",
+        "input": "cảm ứng cảm biến",
+        "output": "hiển thị rung",
+        "power": "pin sạc",
+        "network": "Bluetooth",
+        "use": "đeo người"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-06",
+      "label": "Máy đọc sách",
+      "attributes": {
+        "role": "đọc nội dung",
+        "portable": "có",
+        "display": "có",
+        "input": "cảm ứng",
+        "output": "mực điện tử",
+        "power": "pin sạc",
+        "network": "WiFi",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-07",
+      "label": "Máy in laser",
+      "attributes": {
+        "role": "in ấn",
+        "portable": "không",
+        "display": "có",
+        "input": "lệnh in",
+        "output": "giấy",
+        "power": "điện lưới",
+        "network": "LAN USB",
+        "use": "văn phòng"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-08",
+      "label": "Máy quét phẳng",
+      "attributes": {
+        "role": "số hóa",
+        "portable": "không",
+        "display": "không",
+        "input": "ảnh giấy",
+        "output": "dữ liệu số",
+        "power": "điện lưới",
+        "network": "USB",
+        "use": "văn phòng"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-09",
+      "label": "Máy chiếu",
+      "attributes": {
+        "role": "trình chiếu",
+        "portable": "không",
+        "display": "không",
+        "input": "tín hiệu video",
+        "output": "hình chiếu",
+        "power": "điện lưới",
+        "network": "HDMI",
+        "use": "phòng học"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-10",
+      "label": "Màn hình máy tính",
+      "attributes": {
+        "role": "hiển thị",
+        "portable": "không",
+        "display": "có",
+        "input": "tín hiệu video",
+        "output": "hình ảnh",
+        "power": "điện lưới",
+        "network": "HDMI",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-11",
+      "label": "Tivi thông minh",
+      "attributes": {
+        "role": "giải trí",
+        "portable": "không",
+        "display": "có",
+        "input": "remote mạng",
+        "output": "âm thanh hình ảnh",
+        "power": "điện lưới",
+        "network": "WiFi HDMI",
+        "use": "gia đình"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-12",
+      "label": "Loa Bluetooth",
+      "attributes": {
+        "role": "phát âm thanh",
+        "portable": "có",
+        "display": "không",
+        "input": "tín hiệu âm thanh",
+        "output": "âm thanh",
+        "power": "pin sạc",
+        "network": "Bluetooth",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-13",
+      "label": "Tai nghe Bluetooth",
+      "attributes": {
+        "role": "phát âm thanh",
+        "portable": "có",
+        "display": "không",
+        "input": "tín hiệu âm thanh",
+        "output": "âm thanh",
+        "power": "pin sạc",
+        "network": "Bluetooth",
+        "use": "đeo người"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-14",
+      "label": "Micro USB",
+      "attributes": {
+        "role": "thu âm",
+        "portable": "có",
+        "display": "không",
+        "input": "âm thanh",
+        "output": "dữ liệu số",
+        "power": "USB",
+        "network": "USB",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-15",
+      "label": "Webcam USB",
+      "attributes": {
+        "role": "ghi hình",
+        "portable": "không",
+        "display": "không",
+        "input": "ánh sáng",
+        "output": "dữ liệu số",
+        "power": "USB",
+        "network": "USB",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-16",
+      "label": "Máy ảnh mirrorless",
+      "attributes": {
+        "role": "ghi hình",
+        "portable": "có",
+        "display": "có",
+        "input": "ánh sáng",
+        "output": "dữ liệu số",
+        "power": "pin sạc",
+        "network": "USB WiFi",
+        "use": "ngoài trời"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-17",
+      "label": "Camera an ninh IP",
+      "attributes": {
+        "role": "giám sát",
+        "portable": "không",
+        "display": "không",
+        "input": "ánh sáng",
+        "output": "video mạng",
+        "power": "điện lưới",
+        "network": "LAN WiFi",
+        "use": "gia đình"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-18",
+      "label": "Bộ định tuyến WiFi",
+      "attributes": {
+        "role": "kết nối mạng",
+        "portable": "không",
+        "display": "không",
+        "input": "gói mạng",
+        "output": "gói mạng",
+        "power": "điện lưới",
+        "network": "LAN WiFi",
+        "use": "gia đình"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-19",
+      "label": "Switch mạng",
+      "attributes": {
+        "role": "kết nối mạng",
+        "portable": "không",
+        "display": "không",
+        "input": "gói mạng",
+        "output": "gói mạng",
+        "power": "điện lưới",
+        "network": "LAN",
+        "use": "văn phòng"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-22",
+      "label": "Máy chơi game cầm tay",
+      "attributes": {
+        "role": "giải trí",
+        "portable": "có",
+        "display": "có",
+        "input": "nút bấm",
+        "output": "âm thanh hình ảnh",
+        "power": "pin sạc",
+        "network": "WiFi",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-23",
+      "label": "Kính VR độc lập",
+      "attributes": {
+        "role": "giải trí",
+        "portable": "có",
+        "display": "có",
+        "input": "tay cầm cảm biến",
+        "output": "không gian ảo",
+        "power": "pin sạc",
+        "network": "WiFi",
+        "use": "đeo người"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-24",
+      "label": "Robot hút bụi",
+      "attributes": {
+        "role": "làm sạch",
+        "portable": "có",
+        "display": "không",
+        "input": "cảm biến",
+        "output": "chuyển động hút",
+        "power": "pin sạc",
+        "network": "WiFi",
+        "use": "gia đình"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Dữ liệu tự biên soạn; chưa đối chiếu từng ô với tài liệu chuyên môn. Áp dụng conventions của domain."
+      }
+    },
+    {
+      "id": "technology-25",
+      "label": "Bàn phím USB",
+      "attributes": {
+        "role": "nhập liệu",
+        "portable": "không",
+        "display": "không",
+        "input": "phím bấm",
+        "output": "dữ liệu số",
+        "power": "USB",
+        "network": "USB",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "technology-26",
+      "label": "Chuột quang USB",
+      "attributes": {
+        "role": "nhập liệu",
+        "portable": "có",
+        "display": "không",
+        "input": "chuyển động và nút bấm",
+        "output": "dữ liệu số",
+        "power": "USB",
+        "network": "USB",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "technology-27",
+      "label": "Bảng vẽ đồ họa không màn hình",
+      "attributes": {
+        "role": "nhập liệu",
+        "portable": "không",
+        "display": "không",
+        "input": "bút cảm ứng",
+        "output": "dữ liệu số",
+        "power": "USB",
+        "network": "USB",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "technology-28",
+      "label": "Máy in 3D FDM để bàn",
+      "attributes": {
+        "role": "chế tạo",
+        "portable": "không",
+        "display": "có",
+        "input": "lệnh in",
+        "output": "vật thể",
+        "power": "điện lưới",
+        "network": "USB",
+        "use": "văn phòng"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "technology-29",
+      "label": "Máy quét mã vạch USB",
+      "attributes": {
+        "role": "số hóa",
+        "portable": "có",
+        "display": "không",
+        "input": "ánh sáng",
+        "output": "dữ liệu số",
+        "power": "USB",
+        "network": "USB",
+        "use": "bán lẻ"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "technology-30",
+      "label": "Loa thông minh",
+      "attributes": {
+        "role": "phát âm thanh",
+        "portable": "không",
+        "display": "không",
+        "input": "giọng nói",
+        "output": "âm thanh",
+        "power": "điện lưới",
+        "network": "WiFi",
+        "use": "gia đình"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "technology-31",
+      "label": "Máy ghi âm cầm tay",
+      "attributes": {
+        "role": "thu âm",
+        "portable": "có",
+        "display": "có",
+        "input": "âm thanh",
+        "output": "dữ liệu số",
+        "power": "pin sạc",
+        "network": "USB",
+        "use": "ngoài trời"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "technology-32",
+      "label": "Camera hành trình ô tô",
+      "attributes": {
+        "role": "ghi hình",
+        "portable": "không",
+        "display": "có",
+        "input": "ánh sáng",
+        "output": "dữ liệu số",
+        "power": "nguồn xe",
+        "network": "USB",
+        "use": "trên xe"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "technology-33",
+      "label": "Bộ phát WiFi di động",
+      "attributes": {
+        "role": "kết nối mạng",
+        "portable": "có",
+        "display": "có",
+        "input": "gói mạng",
+        "output": "gói mạng",
+        "power": "pin sạc",
+        "network": "di động WiFi",
+        "use": "cá nhân"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    },
+    {
+      "id": "technology-34",
+      "label": "Ổ lưu trữ NAS",
+      "attributes": {
+        "role": "lưu trữ",
+        "portable": "không",
+        "display": "không",
+        "input": "dữ liệu số",
+        "output": "dữ liệu số",
+        "power": "điện lưới",
+        "network": "LAN",
+        "use": "gia đình"
+      },
+      "icon": "circle",
+      "verification": {
+        "status": "needs-review",
+        "notes": "Mẫu bổ sung cho Master, tự biên soạn theo conventions và nguồn tham khảo của domain; chưa xác minh độc lập từng ô."
+      }
+    }
+  ],
+  "provenance": {
+    "kind": "authored",
+    "sources": [
+      {
+        "title": "ODU — Computing Systems",
+        "url": "https://www.odu.edu/sites/default/files/2025/documents/main-snic-final.pdf",
+        "notes": "Tham khảo input/processing/output; không xác minh thông số từng thiết bị."
+      },
+      {
+        "title": "Synology — NAS basics",
+        "url": "https://event.synology.com/en-me/NASbuyingguide/All",
+        "notes": "Tham khảo mô tả và nhóm phân loại; không xác minh độc lập toàn bộ thuộc tính của các mẫu mới."
+      }
+    ],
+    "conventions": [
+      "Chỉ mô tả cấu hình điển hình, không đại diện mọi model. Portable là di chuyển khi dùng.",
+      "Máy in laser chọn model văn phòng có màn hình; switch Ethernet không WiFi; máy quét phẳng dùng adapter điện.",
+      "Các mẫu mới chọn cấu hình minh họa: bàn phím/bảng vẽ đặt bàn USB; chuột và máy quét mã vạch cầm tay; máy in 3D FDM có màn hình; camera hành trình có màn hình, lấy điện từ xe; bộ phát di động có màn hình; NAS gia đình nối Ethernet. Không đại diện mọi model."
+    ],
+    "notes": "Bộ dữ liệu giáo dục tự biên soạn, 32 đối tượng. Các mẫu trùng vector không phân biệt được đã bị loại khỏi dự án. Nguồn hỗ trợ tham khảo, không chứng nhận toàn bộ ô; cần review dữ kiện và quy ước trước khi dùng như dữ liệu thực tế."
+  }
+}
